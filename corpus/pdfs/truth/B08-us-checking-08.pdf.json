@@ -1,0 +1,453 @@
+{
+  "kind": "statement",
+  "file": "B08-us-checking-08.pdf",
+  "family": "us_checking",
+  "institution": "Meridian Coastal Bank",
+  "accountType": "checking",
+  "currency": "USD",
+  "periodStart": "2025-08-01",
+  "periodEnd": "2025-08-31",
+  "opening": 1415653,
+  "closing": 5267263,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "negative amounts in parentheses (123.45)",
+    "wrapped 2-line descriptions"
+  ],
+  "transactions": [
+    {
+      "date": "2025-08-01",
+      "description": "ACH CREDIT STRIPE PAYOUT SETTLEMENT BATCH 2026",
+      "amount": 205612,
+      "balance": 1621265
+    },
+    {
+      "date": "2025-08-01",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -11237,
+      "balance": 1610028
+    },
+    {
+      "date": "2025-08-01",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 361408,
+      "balance": 1971436
+    },
+    {
+      "date": "2025-08-02",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR POS DEBIT CARD 4821",
+      "amount": -5824,
+      "balance": 1965612
+    },
+    {
+      "date": "2025-08-02",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -4585,
+      "balance": 1961027
+    },
+    {
+      "date": "2025-08-02",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -15987,
+      "balance": 1945040
+    },
+    {
+      "date": "2025-08-03",
+      "description": "ACH CREDIT STRIPE PAYOUT SETTLEMENT BATCH 2026",
+      "amount": 146108,
+      "balance": 2091148
+    },
+    {
+      "date": "2025-08-03",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -10527,
+      "balance": 2080621
+    },
+    {
+      "date": "2025-08-03",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -163696,
+      "balance": 1916925
+    },
+    {
+      "date": "2025-08-04",
+      "description": "ACH CREDIT STRIPE PAYOUT SETTLEMENT BATCH 2026",
+      "amount": 367550,
+      "balance": 2284475
+    },
+    {
+      "date": "2025-08-04",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -13214,
+      "balance": 2271261
+    },
+    {
+      "date": "2025-08-05",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -10843,
+      "balance": 2260418
+    },
+    {
+      "date": "2025-08-05",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -21132,
+      "balance": 2239286
+    },
+    {
+      "date": "2025-08-05",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -2773,
+      "balance": 2236513
+    },
+    {
+      "date": "2025-08-05",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -207906,
+      "balance": 2028607
+    },
+    {
+      "date": "2025-08-05",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA CARD PURCHASE 4821",
+      "amount": -16093,
+      "balance": 2012514
+    },
+    {
+      "date": "2025-08-05",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 405038,
+      "balance": 2417552
+    },
+    {
+      "date": "2025-08-06",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -29849,
+      "balance": 2387703
+    },
+    {
+      "date": "2025-08-09",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -15655,
+      "balance": 2372048
+    },
+    {
+      "date": "2025-08-09",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 63810,
+      "balance": 2435858
+    },
+    {
+      "date": "2025-08-09",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -3342,
+      "balance": 2432516
+    },
+    {
+      "date": "2025-08-09",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA CARD PURCHASE 4821",
+      "amount": -22958,
+      "balance": 2409558
+    },
+    {
+      "date": "2025-08-10",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -6813,
+      "balance": 2402745
+    },
+    {
+      "date": "2025-08-10",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 374572,
+      "balance": 2777317
+    },
+    {
+      "date": "2025-08-11",
+      "description": "GITHUB INC HTTPSGITHUB.C CA MONTHLY SUBSCRIPTION",
+      "amount": -7781,
+      "balance": 2769536
+    },
+    {
+      "date": "2025-08-11",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -12534,
+      "balance": 2757002
+    },
+    {
+      "date": "2025-08-11",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 436086,
+      "balance": 3193088
+    },
+    {
+      "date": "2025-08-11",
+      "description": "VERIZON WIRELESS BILL PAY ACH AUTO DEBIT",
+      "amount": -11201,
+      "balance": 3181887
+    },
+    {
+      "date": "2025-08-11",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 86449,
+      "balance": 3268336
+    },
+    {
+      "date": "2025-08-12",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -6261,
+      "balance": 3262075
+    },
+    {
+      "date": "2025-08-12",
+      "description": "MOBILE CHECK DEPOSIT #1042 CLEARED FUNDS",
+      "amount": 104324,
+      "balance": 3366399
+    },
+    {
+      "date": "2025-08-12",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -17428,
+      "balance": 3348971
+    },
+    {
+      "date": "2025-08-12",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -5586,
+      "balance": 3343385
+    },
+    {
+      "date": "2025-08-12",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -29793,
+      "balance": 3313592
+    },
+    {
+      "date": "2025-08-13",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -43883,
+      "balance": 3269709
+    },
+    {
+      "date": "2025-08-13",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 238140,
+      "balance": 3507849
+    },
+    {
+      "date": "2025-08-13",
+      "description": "MOBILE CHECK DEPOSIT #1042 CLEARED FUNDS",
+      "amount": 109875,
+      "balance": 3617724
+    },
+    {
+      "date": "2025-08-13",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 432129,
+      "balance": 4049853
+    },
+    {
+      "date": "2025-08-14",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 416535,
+      "balance": 4466388
+    },
+    {
+      "date": "2025-08-14",
+      "description": "GUSTO PAYROLL TAX DEBIT ACH DEBIT REF 991827",
+      "amount": -125735,
+      "balance": 4340653
+    },
+    {
+      "date": "2025-08-14",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -11694,
+      "balance": 4328959
+    },
+    {
+      "date": "2025-08-15",
+      "description": "SHELL OIL 57442109800",
+      "amount": -3860,
+      "balance": 4325099
+    },
+    {
+      "date": "2025-08-15",
+      "description": "GUSTO PAYROLL TAX DEBIT ACH DEBIT REF 991827",
+      "amount": -178123,
+      "balance": 4146976
+    },
+    {
+      "date": "2025-08-15",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -40947,
+      "balance": 4106029
+    },
+    {
+      "date": "2025-08-16",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 93913,
+      "balance": 4199942
+    },
+    {
+      "date": "2025-08-16",
+      "description": "TRADER JOES #148 SEATTLE WA DEBIT CARD PURCHASE",
+      "amount": -2808,
+      "balance": 4197134
+    },
+    {
+      "date": "2025-08-16",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -923,
+      "balance": 4196211
+    },
+    {
+      "date": "2025-08-16",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -20277,
+      "balance": 4175934
+    },
+    {
+      "date": "2025-08-19",
+      "description": "GUSTO PAYROLL TAX DEBIT ACH DEBIT REF 991827",
+      "amount": -96086,
+      "balance": 4079848
+    },
+    {
+      "date": "2025-08-20",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -23378,
+      "balance": 4056470
+    },
+    {
+      "date": "2025-08-20",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -13303,
+      "balance": 4043167
+    },
+    {
+      "date": "2025-08-21",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 193242,
+      "balance": 4236409
+    },
+    {
+      "date": "2025-08-21",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -16443,
+      "balance": 4219966
+    },
+    {
+      "date": "2025-08-22",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -2514,
+      "balance": 4217452
+    },
+    {
+      "date": "2025-08-22",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -1938,
+      "balance": 4215514
+    },
+    {
+      "date": "2025-08-23",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -5852,
+      "balance": 4209662
+    },
+    {
+      "date": "2025-08-23",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -3797,
+      "balance": 4205865
+    },
+    {
+      "date": "2025-08-23",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -12897,
+      "balance": 4192968
+    },
+    {
+      "date": "2025-08-24",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 55367,
+      "balance": 4248335
+    },
+    {
+      "date": "2025-08-24",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -8197,
+      "balance": 4240138
+    },
+    {
+      "date": "2025-08-25",
+      "description": "DIRECT DEPOSIT PAYROLL NORTHWIND SYSTEMS INC",
+      "amount": 410817,
+      "balance": 4650955
+    },
+    {
+      "date": "2025-08-26",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -5868,
+      "balance": 4645087
+    },
+    {
+      "date": "2025-08-26",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 176491,
+      "balance": 4821578
+    },
+    {
+      "date": "2025-08-28",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -3796,
+      "balance": 4817782
+    },
+    {
+      "date": "2025-08-28",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -60134,
+      "balance": 4757648
+    },
+    {
+      "date": "2025-08-29",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 285601,
+      "balance": 5043249
+    },
+    {
+      "date": "2025-08-30",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -997,
+      "balance": 5042252
+    },
+    {
+      "date": "2025-08-30",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 339190,
+      "balance": 5381442
+    },
+    {
+      "date": "2025-08-31",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1440,
+      "balance": 5380002
+    },
+    {
+      "date": "2025-08-31",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -20422,
+      "balance": 5359580
+    },
+    {
+      "date": "2025-08-31",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -61441,
+      "balance": 5298139
+    },
+    {
+      "date": "2025-08-31",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -30876,
+      "balance": 5267263
+    }
+  ]
+}

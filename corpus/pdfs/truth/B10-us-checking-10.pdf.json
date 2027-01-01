@@ -1,0 +1,375 @@
+{
+  "kind": "statement",
+  "file": "B10-us-checking-10.pdf",
+  "family": "us_checking",
+  "institution": "Meridian Coastal Bank",
+  "accountType": "checking",
+  "currency": "USD",
+  "periodStart": "2025-10-01",
+  "periodEnd": "2025-10-31",
+  "opening": 811432,
+  "closing": 2427939,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "negative amounts in parentheses (123.45)",
+    "wrapped 2-line descriptions"
+  ],
+  "transactions": [
+    {
+      "date": "2025-10-01",
+      "description": "DIRECT DEPOSIT PAYROLL NORTHWIND SYSTEMS INC",
+      "amount": 423620,
+      "balance": 1235052
+    },
+    {
+      "date": "2025-10-02",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -13380,
+      "balance": 1221672
+    },
+    {
+      "date": "2025-10-03",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 44198,
+      "balance": 1265870
+    },
+    {
+      "date": "2025-10-04",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -4066,
+      "balance": 1261804
+    },
+    {
+      "date": "2025-10-05",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -5175,
+      "balance": 1256629
+    },
+    {
+      "date": "2025-10-06",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -15148,
+      "balance": 1241481
+    },
+    {
+      "date": "2025-10-07",
+      "description": "VERIZON WIRELESS BILL PAY ACH AUTO DEBIT",
+      "amount": -13493,
+      "balance": 1227988
+    },
+    {
+      "date": "2025-10-07",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -13968,
+      "balance": 1214020
+    },
+    {
+      "date": "2025-10-08",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 505876,
+      "balance": 1719896
+    },
+    {
+      "date": "2025-10-08",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 96793,
+      "balance": 1816689
+    },
+    {
+      "date": "2025-10-09",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -148642,
+      "balance": 1668047
+    },
+    {
+      "date": "2025-10-10",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -62581,
+      "balance": 1605466
+    },
+    {
+      "date": "2025-10-10",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -226599,
+      "balance": 1378867
+    },
+    {
+      "date": "2025-10-11",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -2303,
+      "balance": 1376564
+    },
+    {
+      "date": "2025-10-11",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -11340,
+      "balance": 1365224
+    },
+    {
+      "date": "2025-10-11",
+      "description": "GITHUB INC HTTPSGITHUB.C CA MONTHLY SUBSCRIPTION",
+      "amount": -8329,
+      "balance": 1356895
+    },
+    {
+      "date": "2025-10-11",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 333915,
+      "balance": 1690810
+    },
+    {
+      "date": "2025-10-12",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -7640,
+      "balance": 1683170
+    },
+    {
+      "date": "2025-10-12",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR POS DEBIT CARD 4821",
+      "amount": -11033,
+      "balance": 1672137
+    },
+    {
+      "date": "2025-10-13",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -8385,
+      "balance": 1663752
+    },
+    {
+      "date": "2025-10-13",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -10324,
+      "balance": 1653428
+    },
+    {
+      "date": "2025-10-13",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -7547,
+      "balance": 1645881
+    },
+    {
+      "date": "2025-10-14",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 353962,
+      "balance": 1999843
+    },
+    {
+      "date": "2025-10-14",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 49670,
+      "balance": 2049513
+    },
+    {
+      "date": "2025-10-14",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -3841,
+      "balance": 2045672
+    },
+    {
+      "date": "2025-10-15",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -177122,
+      "balance": 1868550
+    },
+    {
+      "date": "2025-10-15",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -59422,
+      "balance": 1809128
+    },
+    {
+      "date": "2025-10-15",
+      "description": "DELTA AIR LINES ATLANTA GA TICKET 0062394810294",
+      "amount": -22641,
+      "balance": 1786487
+    },
+    {
+      "date": "2025-10-15",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -7953,
+      "balance": 1778534
+    },
+    {
+      "date": "2025-10-15",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 2271,
+      "balance": 1780805
+    },
+    {
+      "date": "2025-10-16",
+      "description": "MOBILE CHECK DEPOSIT #1042 CLEARED FUNDS",
+      "amount": 112066,
+      "balance": 1892871
+    },
+    {
+      "date": "2025-10-16",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -28787,
+      "balance": 1864084
+    },
+    {
+      "date": "2025-10-16",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -11340,
+      "balance": 1852744
+    },
+    {
+      "date": "2025-10-17",
+      "description": "STAPLES 00345 OFFICE SUPPLIES POS PURCHASE",
+      "amount": -15237,
+      "balance": 1837507
+    },
+    {
+      "date": "2025-10-19",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -12205,
+      "balance": 1825302
+    },
+    {
+      "date": "2025-10-19",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -26864,
+      "balance": 1798438
+    },
+    {
+      "date": "2025-10-21",
+      "description": "STAPLES 00345 OFFICE SUPPLIES POS PURCHASE",
+      "amount": -1718,
+      "balance": 1796720
+    },
+    {
+      "date": "2025-10-21",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 112702,
+      "balance": 1909422
+    },
+    {
+      "date": "2025-10-21",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 102077,
+      "balance": 2011499
+    },
+    {
+      "date": "2025-10-23",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -4358,
+      "balance": 2007141
+    },
+    {
+      "date": "2025-10-23",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -92406,
+      "balance": 1914735
+    },
+    {
+      "date": "2025-10-24",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -9385,
+      "balance": 1905350
+    },
+    {
+      "date": "2025-10-24",
+      "description": "ZOOM.US 888-799-9666 CA RECURRING CHARGE",
+      "amount": -4141,
+      "balance": 1901209
+    },
+    {
+      "date": "2025-10-25",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -2598,
+      "balance": 1898611
+    },
+    {
+      "date": "2025-10-25",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 82621,
+      "balance": 1981232
+    },
+    {
+      "date": "2025-10-26",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -4137,
+      "balance": 1977095
+    },
+    {
+      "date": "2025-10-26",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -15280,
+      "balance": 1961815
+    },
+    {
+      "date": "2025-10-26",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -10267,
+      "balance": 1951548
+    },
+    {
+      "date": "2025-10-27",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA RECURRING CARD PMT",
+      "amount": -28527,
+      "balance": 1923021
+    },
+    {
+      "date": "2025-10-27",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -152777,
+      "balance": 1770244
+    },
+    {
+      "date": "2025-10-27",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -4913,
+      "balance": 1765331
+    },
+    {
+      "date": "2025-10-28",
+      "description": "ACH CREDIT STRIPE PAYOUT SETTLEMENT BATCH 2026",
+      "amount": 312080,
+      "balance": 2077411
+    },
+    {
+      "date": "2025-10-29",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -13607,
+      "balance": 2063804
+    },
+    {
+      "date": "2025-10-29",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -2029,
+      "balance": 2061775
+    },
+    {
+      "date": "2025-10-29",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -3957,
+      "balance": 2057818
+    },
+    {
+      "date": "2025-10-30",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 86522,
+      "balance": 2144340
+    },
+    {
+      "date": "2025-10-30",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 2458,
+      "balance": 2146798
+    },
+    {
+      "date": "2025-10-30",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -4137,
+      "balance": 2142661
+    },
+    {
+      "date": "2025-10-31",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 285278,
+      "balance": 2427939
+    }
+  ]
+}

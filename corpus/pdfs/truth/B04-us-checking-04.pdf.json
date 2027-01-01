@@ -1,0 +1,368 @@
+{
+  "kind": "statement",
+  "file": "B04-us-checking-04.pdf",
+  "family": "us_checking",
+  "institution": "Meridian Coastal Bank",
+  "accountType": "checking",
+  "currency": "USD",
+  "periodStart": "2025-04-01",
+  "periodEnd": "2025-04-30",
+  "opening": 1733373,
+  "closing": 3108818,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "wrapped 2-line descriptions"
+  ],
+  "transactions": [
+    {
+      "date": "2025-04-01",
+      "description": "TRADER JOES #148 SEATTLE WA DEBIT CARD PURCHASE",
+      "amount": -13394,
+      "balance": 1719979
+    },
+    {
+      "date": "2025-04-02",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -8123,
+      "balance": 1711856
+    },
+    {
+      "date": "2025-04-02",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 377915,
+      "balance": 2089771
+    },
+    {
+      "date": "2025-04-02",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -241874,
+      "balance": 1847897
+    },
+    {
+      "date": "2025-04-03",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -17985,
+      "balance": 1829912
+    },
+    {
+      "date": "2025-04-03",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -12248,
+      "balance": 1817664
+    },
+    {
+      "date": "2025-04-04",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -8542,
+      "balance": 1809122
+    },
+    {
+      "date": "2025-04-04",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1556,
+      "balance": 1807566
+    },
+    {
+      "date": "2025-04-05",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -4623,
+      "balance": 1802943
+    },
+    {
+      "date": "2025-04-05",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 151073,
+      "balance": 1954016
+    },
+    {
+      "date": "2025-04-05",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -20587,
+      "balance": 1933429
+    },
+    {
+      "date": "2025-04-06",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -3221,
+      "balance": 1930208
+    },
+    {
+      "date": "2025-04-06",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA RECURRING CARD PMT",
+      "amount": -10425,
+      "balance": 1919783
+    },
+    {
+      "date": "2025-04-07",
+      "description": "SHELL OIL 57442109800",
+      "amount": -7805,
+      "balance": 1911978
+    },
+    {
+      "date": "2025-04-08",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -10227,
+      "balance": 1901751
+    },
+    {
+      "date": "2025-04-09",
+      "description": "ZOOM.US 888-799-9666 CA RECURRING CHARGE",
+      "amount": -3440,
+      "balance": 1898311
+    },
+    {
+      "date": "2025-04-09",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 109644,
+      "balance": 2007955
+    },
+    {
+      "date": "2025-04-10",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 296340,
+      "balance": 2304295
+    },
+    {
+      "date": "2025-04-10",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -3131,
+      "balance": 2301164
+    },
+    {
+      "date": "2025-04-10",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -33585,
+      "balance": 2267579
+    },
+    {
+      "date": "2025-04-11",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -7082,
+      "balance": 2260497
+    },
+    {
+      "date": "2025-04-11",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -229355,
+      "balance": 2031142
+    },
+    {
+      "date": "2025-04-12",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -13315,
+      "balance": 2017827
+    },
+    {
+      "date": "2025-04-12",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 443567,
+      "balance": 2461394
+    },
+    {
+      "date": "2025-04-12",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -18037,
+      "balance": 2443357
+    },
+    {
+      "date": "2025-04-13",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -9370,
+      "balance": 2433987
+    },
+    {
+      "date": "2025-04-13",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -5246,
+      "balance": 2428741
+    },
+    {
+      "date": "2025-04-14",
+      "description": "DELTA AIR LINES ATLANTA GA TICKET 0062394810294",
+      "amount": -51800,
+      "balance": 2376941
+    },
+    {
+      "date": "2025-04-15",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -11492,
+      "balance": 2365449
+    },
+    {
+      "date": "2025-04-15",
+      "description": "SHELL OIL 57442109800",
+      "amount": -4487,
+      "balance": 2360962
+    },
+    {
+      "date": "2025-04-16",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 143091,
+      "balance": 2504053
+    },
+    {
+      "date": "2025-04-16",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -2505,
+      "balance": 2501548
+    },
+    {
+      "date": "2025-04-17",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -10431,
+      "balance": 2491117
+    },
+    {
+      "date": "2025-04-17",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -1848,
+      "balance": 2489269
+    },
+    {
+      "date": "2025-04-18",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 303299,
+      "balance": 2792568
+    },
+    {
+      "date": "2025-04-19",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -10882,
+      "balance": 2781686
+    },
+    {
+      "date": "2025-04-20",
+      "description": "FEDEX OFFICE PRINT #2201 CARD PURCHASE",
+      "amount": -3070,
+      "balance": 2778616
+    },
+    {
+      "date": "2025-04-20",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 318587,
+      "balance": 3097203
+    },
+    {
+      "date": "2025-04-21",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -11391,
+      "balance": 3085812
+    },
+    {
+      "date": "2025-04-22",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -25585,
+      "balance": 3060227
+    },
+    {
+      "date": "2025-04-22",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -7408,
+      "balance": 3052819
+    },
+    {
+      "date": "2025-04-22",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -14175,
+      "balance": 3038644
+    },
+    {
+      "date": "2025-04-23",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -41470,
+      "balance": 2997174
+    },
+    {
+      "date": "2025-04-24",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -26989,
+      "balance": 2970185
+    },
+    {
+      "date": "2025-04-24",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 383800,
+      "balance": 3353985
+    },
+    {
+      "date": "2025-04-24",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -212020,
+      "balance": 3141965
+    },
+    {
+      "date": "2025-04-25",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -14486,
+      "balance": 3127479
+    },
+    {
+      "date": "2025-04-25",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -3432,
+      "balance": 3124047
+    },
+    {
+      "date": "2025-04-26",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -7583,
+      "balance": 3116464
+    },
+    {
+      "date": "2025-04-27",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -3974,
+      "balance": 3112490
+    },
+    {
+      "date": "2025-04-28",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -8684,
+      "balance": 3103806
+    },
+    {
+      "date": "2025-04-29",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 45132,
+      "balance": 3148938
+    },
+    {
+      "date": "2025-04-29",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -2920,
+      "balance": 3146018
+    },
+    {
+      "date": "2025-04-30",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -5277,
+      "balance": 3140741
+    },
+    {
+      "date": "2025-04-30",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -1604,
+      "balance": 3139137
+    },
+    {
+      "date": "2025-04-30",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -8623,
+      "balance": 3130514
+    },
+    {
+      "date": "2025-04-30",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -6117,
+      "balance": 3124397
+    },
+    {
+      "date": "2025-04-30",
+      "description": "HOME DEPOT #4702 AUSTIN TX DEBIT PURCHASE",
+      "amount": -15579,
+      "balance": 3108818
+    }
+  ]
+}

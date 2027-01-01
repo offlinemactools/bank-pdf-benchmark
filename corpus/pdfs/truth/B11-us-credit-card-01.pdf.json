@@ -1,0 +1,307 @@
+{
+  "kind": "statement",
+  "file": "B11-us-credit-card-01.pdf",
+  "family": "us_credit_card",
+  "institution": "Granite Ridge Visa",
+  "accountType": "credit_card",
+  "currency": "USD",
+  "periodStart": "2025-03-05",
+  "periodEnd": "2025-04-03",
+  "opening": 149931,
+  "closing": 1381634,
+  "balanceDirection": -1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "credit card liability sign convention (charges positive on PDF, payments negative)",
+    "dual date columns (Trans Date + Post Date without year)",
+    "split Payments vs Purchases sections"
+  ],
+  "transactions": [
+    {
+      "date": "2025-03-05",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -5224
+    },
+    {
+      "date": "2025-03-05",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -94553
+    },
+    {
+      "date": "2025-03-06",
+      "description": "SHELL OIL 57442109800",
+      "amount": -5317
+    },
+    {
+      "date": "2025-03-06",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -24457
+    },
+    {
+      "date": "2025-03-07",
+      "description": "ZOOM.US 888-799-9666 CA RECURRING CHARGE",
+      "amount": -3067
+    },
+    {
+      "date": "2025-03-07",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -7566
+    },
+    {
+      "date": "2025-03-07",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -19894
+    },
+    {
+      "date": "2025-03-07",
+      "description": "AUTOPAY PAYMENT - THANK YOU",
+      "amount": 172494
+    },
+    {
+      "date": "2025-03-07",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -41259
+    },
+    {
+      "date": "2025-03-08",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -66668
+    },
+    {
+      "date": "2025-03-11",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -4230
+    },
+    {
+      "date": "2025-03-12",
+      "description": "SHELL OIL 57442109800",
+      "amount": -6963
+    },
+    {
+      "date": "2025-03-13",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR POS DEBIT CARD 4821",
+      "amount": -12496
+    },
+    {
+      "date": "2025-03-13",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -53502
+    },
+    {
+      "date": "2025-03-14",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -40849
+    },
+    {
+      "date": "2025-03-14",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -19484
+    },
+    {
+      "date": "2025-03-14",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA DEBIT CARD PURCHASE",
+      "amount": -24961
+    },
+    {
+      "date": "2025-03-16",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -41299
+    },
+    {
+      "date": "2025-03-17",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -7312
+    },
+    {
+      "date": "2025-03-17",
+      "description": "AUTOPAY PAYMENT - THANK YOU",
+      "amount": 132202
+    },
+    {
+      "date": "2025-03-17",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -10315
+    },
+    {
+      "date": "2025-03-18",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -205177
+    },
+    {
+      "date": "2025-03-18",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -171091
+    },
+    {
+      "date": "2025-03-19",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -125812
+    },
+    {
+      "date": "2025-03-20",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -5435
+    },
+    {
+      "date": "2025-03-20",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1022
+    },
+    {
+      "date": "2025-03-20",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -18527
+    },
+    {
+      "date": "2025-03-21",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -11764
+    },
+    {
+      "date": "2025-03-21",
+      "description": "DELTA AIR LINES CREDIT FARE ADJUSTMENT",
+      "amount": 10772
+    },
+    {
+      "date": "2025-03-21",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -12500
+    },
+    {
+      "date": "2025-03-22",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -4752
+    },
+    {
+      "date": "2025-03-23",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -37961
+    },
+    {
+      "date": "2025-03-23",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -12008
+    },
+    {
+      "date": "2025-03-23",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -1345
+    },
+    {
+      "date": "2025-03-23",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -9119
+    },
+    {
+      "date": "2025-03-23",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -10283
+    },
+    {
+      "date": "2025-03-24",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -9917
+    },
+    {
+      "date": "2025-03-25",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -5709
+    },
+    {
+      "date": "2025-03-25",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -8655
+    },
+    {
+      "date": "2025-03-26",
+      "description": "SHELL OIL 57442109800",
+      "amount": -6263
+    },
+    {
+      "date": "2025-03-26",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA RECURRING CARD PMT",
+      "amount": -23950
+    },
+    {
+      "date": "2025-03-26",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -221982
+    },
+    {
+      "date": "2025-03-27",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -38778
+    },
+    {
+      "date": "2025-03-27",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -6980
+    },
+    {
+      "date": "2025-03-28",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -766
+    },
+    {
+      "date": "2025-03-28",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1512
+    },
+    {
+      "date": "2025-03-29",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -4524
+    },
+    {
+      "date": "2025-03-30",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -4291
+    },
+    {
+      "date": "2025-03-31",
+      "description": "DELTA AIR LINES CREDIT FARE ADJUSTMENT",
+      "amount": 11527
+    },
+    {
+      "date": "2025-03-31",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -18801
+    },
+    {
+      "date": "2025-04-01",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -4668
+    },
+    {
+      "date": "2025-04-01",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -3871
+    },
+    {
+      "date": "2025-04-02",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -47175
+    },
+    {
+      "date": "2025-04-02",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -14664
+    },
+    {
+      "date": "2025-04-02",
+      "description": "SHELL OIL 57442109800",
+      "amount": -5545
+    },
+    {
+      "date": "2025-04-02",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -7531
+    },
+    {
+      "date": "2025-04-03",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -6904
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "kind": "statement",
+  "file": "B47-scan-us-01.pdf",
+  "family": "scanned_150dpi",
+  "institution": "Alder Creek Bank",
+  "accountType": "checking",
+  "currency": "USD",
+  "periodStart": "2026-01-01",
+  "periodEnd": "2026-01-31",
+  "opening": 904452,
+  "closing": 2523373,
+  "balanceDirection": 1,
+  "scanned": true,
+  "pages": 2,
+  "edgeCases": [
+    "wrapped 2-line descriptions",
+    "150-DPI raster scan, +/-0.5deg skew, JPEG noise, 0 text layer"
+  ],
+  "transactions": [
+    {
+      "date": "2026-01-01",
+      "description": "WIRE TRANSFER CLIENT RETAINER BRIGHTLINE ANALYTICS LLC",
+      "amount": 269084,
+      "balance": 1173536
+    },
+    {
+      "date": "2026-01-02",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -12861,
+      "balance": 1160675
+    },
+    {
+      "date": "2026-01-03",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 192587,
+      "balance": 1353262
+    },
+    {
+      "date": "2026-01-04",
+      "description": "ZOOM.US 888-799-9666 CA RECURRING CHARGE",
+      "amount": -2376,
+      "balance": 1350886
+    },
+    {
+      "date": "2026-01-07",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -11383,
+      "balance": 1339503
+    },
+    {
+      "date": "2026-01-09",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1587,
+      "balance": 1337916
+    },
+    {
+      "date": "2026-01-09",
+      "description": "GUSTO PAYROLL TAX DEBIT ACH DEBIT REF 991827",
+      "amount": -165927,
+      "balance": 1171989
+    },
+    {
+      "date": "2026-01-10",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -3700,
+      "balance": 1168289
+    },
+    {
+      "date": "2026-01-10",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -3936,
+      "balance": 1164353
+    },
+    {
+      "date": "2026-01-10",
+      "description": "WIRE TRANSFER CLIENT RETAINER BRIGHTLINE ANALYTICS LLC",
+      "amount": 513636,
+      "balance": 1677989
+    },
+    {
+      "date": "2026-01-11",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -2940,
+      "balance": 1675049
+    },
+    {
+      "date": "2026-01-11",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -8976,
+      "balance": 1666073
+    },
+    {
+      "date": "2026-01-12",
+      "description": "DELTA AIR LINES ATLANTA GA TICKET 0062394810294",
+      "amount": -68249,
+      "balance": 1597824
+    },
+    {
+      "date": "2026-01-12",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -36383,
+      "balance": 1561441
+    },
+    {
+      "date": "2026-01-12",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -22605,
+      "balance": 1538836
+    },
+    {
+      "date": "2026-01-14",
+      "description": "TRADER JOES #148 SEATTLE WA DEBIT CARD PURCHASE",
+      "amount": -4855,
+      "balance": 1533981
+    },
+    {
+      "date": "2026-01-14",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 1792,
+      "balance": 1535773
+    },
+    {
+      "date": "2026-01-16",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -14115,
+      "balance": 1521658
+    },
+    {
+      "date": "2026-01-16",
+      "description": "STAPLES 00345 OFFICE SUPPLIES POS PURCHASE",
+      "amount": -2267,
+      "balance": 1519391
+    },
+    {
+      "date": "2026-01-17",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -4448,
+      "balance": 1514943
+    },
+    {
+      "date": "2026-01-17",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -8351,
+      "balance": 1506592
+    },
+    {
+      "date": "2026-01-17",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -30122,
+      "balance": 1476470
+    },
+    {
+      "date": "2026-01-17",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -13452,
+      "balance": 1463018
+    },
+    {
+      "date": "2026-01-18",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 458604,
+      "balance": 1921622
+    },
+    {
+      "date": "2026-01-18",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -12084,
+      "balance": 1909538
+    },
+    {
+      "date": "2026-01-18",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -107620,
+      "balance": 1801918
+    },
+    {
+      "date": "2026-01-19",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -12717,
+      "balance": 1789201
+    },
+    {
+      "date": "2026-01-21",
+      "description": "DIRECT DEPOSIT PAYROLL NORTHWIND SYSTEMS INC",
+      "amount": 423795,
+      "balance": 2212996
+    },
+    {
+      "date": "2026-01-21",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -10527,
+      "balance": 2202469
+    },
+    {
+      "date": "2026-01-26",
+      "description": "SHELL OIL 57442109800",
+      "amount": -4283,
+      "balance": 2198186
+    },
+    {
+      "date": "2026-01-26",
+      "description": "INTEREST PAID ON BALANCE MONTHLY APY CREDIT",
+      "amount": 935,
+      "balance": 2199121
+    },
+    {
+      "date": "2026-01-26",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 235845,
+      "balance": 2434966
+    },
+    {
+      "date": "2026-01-27",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -4595,
+      "balance": 2430371
+    },
+    {
+      "date": "2026-01-27",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -217898,
+      "balance": 2212473
+    },
+    {
+      "date": "2026-01-27",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 196649,
+      "balance": 2409122
+    },
+    {
+      "date": "2026-01-28",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -3443,
+      "balance": 2405679
+    },
+    {
+      "date": "2026-01-28",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 143200,
+      "balance": 2548879
+    },
+    {
+      "date": "2026-01-29",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 36760,
+      "balance": 2585639
+    },
+    {
+      "date": "2026-01-29",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -6143,
+      "balance": 2579496
+    },
+    {
+      "date": "2026-01-29",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -12700,
+      "balance": 2566796
+    },
+    {
+      "date": "2026-01-31",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -41355,
+      "balance": 2525441
+    },
+    {
+      "date": "2026-01-31",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -2068,
+      "balance": 2523373
+    }
+  ]
+}

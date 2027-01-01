@@ -1,0 +1,327 @@
+{
+  "kind": "statement",
+  "file": "B16-us-credit-card-06.pdf",
+  "family": "us_credit_card",
+  "institution": "Bayview Corporate Card",
+  "accountType": "credit_card",
+  "currency": "USD",
+  "periodStart": "2025-08-05",
+  "periodEnd": "2025-09-03",
+  "opening": 235653,
+  "closing": 1444757,
+  "balanceDirection": -1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "credit card liability sign convention (charges positive on PDF, payments negative)",
+    "dual date columns (Trans Date + Post Date without year)",
+    "split Payments vs Purchases sections"
+  ],
+  "transactions": [
+    {
+      "date": "2025-08-06",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -6024
+    },
+    {
+      "date": "2025-08-07",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -209044
+    },
+    {
+      "date": "2025-08-07",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -201353
+    },
+    {
+      "date": "2025-08-08",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -9441
+    },
+    {
+      "date": "2025-08-08",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -2692
+    },
+    {
+      "date": "2025-08-08",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -29620
+    },
+    {
+      "date": "2025-08-09",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -9826
+    },
+    {
+      "date": "2025-08-09",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1520
+    },
+    {
+      "date": "2025-08-09",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -19211
+    },
+    {
+      "date": "2025-08-10",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -41563
+    },
+    {
+      "date": "2025-08-10",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -10926
+    },
+    {
+      "date": "2025-08-10",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -14574
+    },
+    {
+      "date": "2025-08-11",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -5402
+    },
+    {
+      "date": "2025-08-11",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -3727
+    },
+    {
+      "date": "2025-08-13",
+      "description": "SHELL OIL 57442109800",
+      "amount": -8052
+    },
+    {
+      "date": "2025-08-13",
+      "description": "AMAZON MKTPL REFUND WA",
+      "amount": 8312
+    },
+    {
+      "date": "2025-08-14",
+      "description": "ZOOM.US 888-799-9666 CA RECURRING CHARGE",
+      "amount": -4831
+    },
+    {
+      "date": "2025-08-14",
+      "description": "SHELL OIL 57442109800",
+      "amount": -7463
+    },
+    {
+      "date": "2025-08-14",
+      "description": "AUTOPAY PAYMENT - THANK YOU",
+      "amount": 154734
+    },
+    {
+      "date": "2025-08-15",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -11979
+    },
+    {
+      "date": "2025-08-15",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -9047
+    },
+    {
+      "date": "2025-08-15",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -36522
+    },
+    {
+      "date": "2025-08-15",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -11509
+    },
+    {
+      "date": "2025-08-15",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -7727
+    },
+    {
+      "date": "2025-08-15",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -3869
+    },
+    {
+      "date": "2025-08-16",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -10800
+    },
+    {
+      "date": "2025-08-19",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -23192
+    },
+    {
+      "date": "2025-08-19",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -58072
+    },
+    {
+      "date": "2025-08-19",
+      "description": "ZOOM.US 888-799-9666 CA RECURRING CHARGE",
+      "amount": -3863
+    },
+    {
+      "date": "2025-08-19",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -12984
+    },
+    {
+      "date": "2025-08-19",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -9762
+    },
+    {
+      "date": "2025-08-19",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -24799
+    },
+    {
+      "date": "2025-08-19",
+      "description": "GUSTO PAYROLL TAX DEBIT ACH DEBIT REF 991827",
+      "amount": -166977
+    },
+    {
+      "date": "2025-08-20",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -4998
+    },
+    {
+      "date": "2025-08-21",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -8377
+    },
+    {
+      "date": "2025-08-22",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -4429
+    },
+    {
+      "date": "2025-08-22",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -2570
+    },
+    {
+      "date": "2025-08-22",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -15703
+    },
+    {
+      "date": "2025-08-24",
+      "description": "SHELL OIL 57442109800",
+      "amount": -5460
+    },
+    {
+      "date": "2025-08-24",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -2021
+    },
+    {
+      "date": "2025-08-25",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -8884
+    },
+    {
+      "date": "2025-08-25",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -17709
+    },
+    {
+      "date": "2025-08-27",
+      "description": "AMAZON MKTPL REFUND WA",
+      "amount": 3600
+    },
+    {
+      "date": "2025-08-27",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -52729
+    },
+    {
+      "date": "2025-08-28",
+      "description": "DELTA AIR LINES ATLANTA GA TICKET 0062394810294",
+      "amount": -43297
+    },
+    {
+      "date": "2025-08-28",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -1634
+    },
+    {
+      "date": "2025-08-29",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -5440
+    },
+    {
+      "date": "2025-08-29",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -14663
+    },
+    {
+      "date": "2025-08-30",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -21834
+    },
+    {
+      "date": "2025-08-31",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -21616
+    },
+    {
+      "date": "2025-08-31",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -7062
+    },
+    {
+      "date": "2025-08-31",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -19481
+    },
+    {
+      "date": "2025-09-01",
+      "description": "FEDEX OFFICE PRINT #2201 CARD PURCHASE",
+      "amount": -5932
+    },
+    {
+      "date": "2025-09-01",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -20907
+    },
+    {
+      "date": "2025-09-01",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -4348
+    },
+    {
+      "date": "2025-09-02",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -26435
+    },
+    {
+      "date": "2025-09-02",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA RECURRING CARD PMT",
+      "amount": -7878
+    },
+    {
+      "date": "2025-09-02",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -42801
+    },
+    {
+      "date": "2025-09-02",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -6691
+    },
+    {
+      "date": "2025-09-02",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -7883
+    },
+    {
+      "date": "2025-09-03",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -18597
+    }
+  ]
+}

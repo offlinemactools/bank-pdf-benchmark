@@ -1,0 +1,742 @@
+{
+  "kind": "statement",
+  "file": "B44-us-quarterly-5pg-02.pdf",
+  "family": "us_high_density",
+  "institution": "Cascadia Commercial Treasury",
+  "accountType": "checking",
+  "currency": "USD",
+  "periodStart": "2025-04-01",
+  "periodEnd": "2025-06-28",
+  "opening": 2281841,
+  "closing": 7656956,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 4,
+  "edgeCases": [
+    "unsigned dual columns (Withdrawals vs Deposits)",
+    "high-density 4-page quarter-end statement (120 rows)",
+    "wrapped 2-line descriptions"
+  ],
+  "transactions": [
+    {
+      "date": "2025-04-01",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -1480,
+      "balance": 2280361
+    },
+    {
+      "date": "2025-04-03",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -3019,
+      "balance": 2277342
+    },
+    {
+      "date": "2025-04-05",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 313724,
+      "balance": 2591066
+    },
+    {
+      "date": "2025-04-06",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -5371,
+      "balance": 2585695
+    },
+    {
+      "date": "2025-04-07",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -8427,
+      "balance": 2577268
+    },
+    {
+      "date": "2025-04-07",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1446,
+      "balance": 2575822
+    },
+    {
+      "date": "2025-04-08",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -1585,
+      "balance": 2574237
+    },
+    {
+      "date": "2025-04-09",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 384111,
+      "balance": 2958348
+    },
+    {
+      "date": "2025-04-09",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 90248,
+      "balance": 3048596
+    },
+    {
+      "date": "2025-04-10",
+      "description": "ACH CREDIT STRIPE PAYOUT SETTLEMENT BATCH 2026",
+      "amount": 292308,
+      "balance": 3340904
+    },
+    {
+      "date": "2025-04-10",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -38201,
+      "balance": 3302703
+    },
+    {
+      "date": "2025-04-11",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -10193,
+      "balance": 3292510
+    },
+    {
+      "date": "2025-04-11",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -4278,
+      "balance": 3288232
+    },
+    {
+      "date": "2025-04-12",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 378489,
+      "balance": 3666721
+    },
+    {
+      "date": "2025-04-12",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -22562,
+      "balance": 3644159
+    },
+    {
+      "date": "2025-04-13",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -1845,
+      "balance": 3642314
+    },
+    {
+      "date": "2025-04-14",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 170955,
+      "balance": 3813269
+    },
+    {
+      "date": "2025-04-15",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -28309,
+      "balance": 3784960
+    },
+    {
+      "date": "2025-04-17",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -3324,
+      "balance": 3781636
+    },
+    {
+      "date": "2025-04-18",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -9747,
+      "balance": 3771889
+    },
+    {
+      "date": "2025-04-19",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 124098,
+      "balance": 3895987
+    },
+    {
+      "date": "2025-04-19",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA CARD PURCHASE 4821",
+      "amount": -2612,
+      "balance": 3893375
+    },
+    {
+      "date": "2025-04-20",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 287099,
+      "balance": 4180474
+    },
+    {
+      "date": "2025-04-20",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 73666,
+      "balance": 4254140
+    },
+    {
+      "date": "2025-04-21",
+      "description": "HOME DEPOT #4702 AUSTIN TX DEBIT PURCHASE",
+      "amount": -3040,
+      "balance": 4251100
+    },
+    {
+      "date": "2025-04-21",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -11720,
+      "balance": 4239380
+    },
+    {
+      "date": "2025-04-22",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -38062,
+      "balance": 4201318
+    },
+    {
+      "date": "2025-04-22",
+      "description": "MOBILE CHECK DEPOSIT #1042 CLEARED FUNDS",
+      "amount": 35468,
+      "balance": 4236786
+    },
+    {
+      "date": "2025-04-23",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -8543,
+      "balance": 4228243
+    },
+    {
+      "date": "2025-04-23",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -4862,
+      "balance": 4223381
+    },
+    {
+      "date": "2025-04-24",
+      "description": "INTEREST PAID ON BALANCE MONTHLY APY CREDIT",
+      "amount": 2410,
+      "balance": 4225791
+    },
+    {
+      "date": "2025-04-25",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -14934,
+      "balance": 4210857
+    },
+    {
+      "date": "2025-04-26",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -49827,
+      "balance": 4161030
+    },
+    {
+      "date": "2025-04-26",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR POS DEBIT CARD 4821",
+      "amount": -16785,
+      "balance": 4144245
+    },
+    {
+      "date": "2025-04-28",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -5764,
+      "balance": 4138481
+    },
+    {
+      "date": "2025-04-28",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -20738,
+      "balance": 4117743
+    },
+    {
+      "date": "2025-04-29",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -3121,
+      "balance": 4114622
+    },
+    {
+      "date": "2025-05-01",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 374034,
+      "balance": 4488656
+    },
+    {
+      "date": "2025-05-01",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 51430,
+      "balance": 4540086
+    },
+    {
+      "date": "2025-05-03",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -2913,
+      "balance": 4537173
+    },
+    {
+      "date": "2025-05-03",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -20958,
+      "balance": 4516215
+    },
+    {
+      "date": "2025-05-03",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -3041,
+      "balance": 4513174
+    },
+    {
+      "date": "2025-05-05",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -4726,
+      "balance": 4508448
+    },
+    {
+      "date": "2025-05-05",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -5746,
+      "balance": 4502702
+    },
+    {
+      "date": "2025-05-06",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 314969,
+      "balance": 4817671
+    },
+    {
+      "date": "2025-05-07",
+      "description": "INTEREST PAID ON BALANCE MONTHLY APY CREDIT",
+      "amount": 1457,
+      "balance": 4819128
+    },
+    {
+      "date": "2025-05-07",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -6946,
+      "balance": 4812182
+    },
+    {
+      "date": "2025-05-08",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -8330,
+      "balance": 4803852
+    },
+    {
+      "date": "2025-05-10",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA DEBIT CARD PURCHASE",
+      "amount": -22668,
+      "balance": 4781184
+    },
+    {
+      "date": "2025-05-10",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -4119,
+      "balance": 4777065
+    },
+    {
+      "date": "2025-05-11",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 299696,
+      "balance": 5076761
+    },
+    {
+      "date": "2025-05-11",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 81458,
+      "balance": 5158219
+    },
+    {
+      "date": "2025-05-11",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -4307,
+      "balance": 5153912
+    },
+    {
+      "date": "2025-05-12",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -6987,
+      "balance": 5146925
+    },
+    {
+      "date": "2025-05-12",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -12360,
+      "balance": 5134565
+    },
+    {
+      "date": "2025-05-12",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -166187,
+      "balance": 4968378
+    },
+    {
+      "date": "2025-05-13",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -15417,
+      "balance": 4952961
+    },
+    {
+      "date": "2025-05-13",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -4371,
+      "balance": 4948590
+    },
+    {
+      "date": "2025-05-13",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 310532,
+      "balance": 5259122
+    },
+    {
+      "date": "2025-05-14",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -6418,
+      "balance": 5252704
+    },
+    {
+      "date": "2025-05-14",
+      "description": "ZOOM.US 888-799-9666 CA RECURRING CHARGE",
+      "amount": -2352,
+      "balance": 5250352
+    },
+    {
+      "date": "2025-05-15",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 498983,
+      "balance": 5749335
+    },
+    {
+      "date": "2025-05-15",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -4452,
+      "balance": 5744883
+    },
+    {
+      "date": "2025-05-16",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -1730,
+      "balance": 5743153
+    },
+    {
+      "date": "2025-05-16",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -3072,
+      "balance": 5740081
+    },
+    {
+      "date": "2025-05-16",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 785,
+      "balance": 5740866
+    },
+    {
+      "date": "2025-05-16",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -3687,
+      "balance": 5737179
+    },
+    {
+      "date": "2025-05-17",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -9318,
+      "balance": 5727861
+    },
+    {
+      "date": "2025-05-17",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 330462,
+      "balance": 6058323
+    },
+    {
+      "date": "2025-05-17",
+      "description": "GITHUB INC HTTPSGITHUB.C CA MONTHLY SUBSCRIPTION",
+      "amount": -7246,
+      "balance": 6051077
+    },
+    {
+      "date": "2025-05-17",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -5655,
+      "balance": 6045422
+    },
+    {
+      "date": "2025-05-17",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -1909,
+      "balance": 6043513
+    },
+    {
+      "date": "2025-05-17",
+      "description": "WIRE TRANSFER CLIENT RETAINER BRIGHTLINE ANALYTICS LLC",
+      "amount": 250991,
+      "balance": 6294504
+    },
+    {
+      "date": "2025-05-18",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -4225,
+      "balance": 6290279
+    },
+    {
+      "date": "2025-05-19",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -31468,
+      "balance": 6258811
+    },
+    {
+      "date": "2025-05-20",
+      "description": "FEDEX OFFICE PRINT #2201 CARD PURCHASE",
+      "amount": -2980,
+      "balance": 6255831
+    },
+    {
+      "date": "2025-05-22",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -22219,
+      "balance": 6233612
+    },
+    {
+      "date": "2025-05-22",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -10613,
+      "balance": 6222999
+    },
+    {
+      "date": "2025-05-23",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR POS DEBIT CARD 4821",
+      "amount": -13783,
+      "balance": 6209216
+    },
+    {
+      "date": "2025-05-23",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 232543,
+      "balance": 6441759
+    },
+    {
+      "date": "2025-05-24",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -20823,
+      "balance": 6420936
+    },
+    {
+      "date": "2025-05-25",
+      "description": "VERIZON WIRELESS BILL PAY ACH AUTO DEBIT",
+      "amount": -8925,
+      "balance": 6412011
+    },
+    {
+      "date": "2025-05-25",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 102985,
+      "balance": 6514996
+    },
+    {
+      "date": "2025-05-26",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -10753,
+      "balance": 6504243
+    },
+    {
+      "date": "2025-05-26",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA DEBIT CARD PURCHASE",
+      "amount": -14552,
+      "balance": 6489691
+    },
+    {
+      "date": "2025-05-26",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -33793,
+      "balance": 6455898
+    },
+    {
+      "date": "2025-05-26",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 2900,
+      "balance": 6458798
+    },
+    {
+      "date": "2025-05-27",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -5859,
+      "balance": 6452939
+    },
+    {
+      "date": "2025-05-28",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -7205,
+      "balance": 6445734
+    },
+    {
+      "date": "2025-05-29",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1534,
+      "balance": 6444200
+    },
+    {
+      "date": "2025-05-30",
+      "description": "WIRE TRANSFER CLIENT RETAINER BRIGHTLINE ANALYTICS LLC",
+      "amount": 162577,
+      "balance": 6606777
+    },
+    {
+      "date": "2025-05-31",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 61035,
+      "balance": 6667812
+    },
+    {
+      "date": "2025-05-31",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 285723,
+      "balance": 6953535
+    },
+    {
+      "date": "2025-06-02",
+      "description": "DIRECT DEPOSIT PAYROLL NORTHWIND SYSTEMS INC",
+      "amount": 381770,
+      "balance": 7335305
+    },
+    {
+      "date": "2025-06-02",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -23870,
+      "balance": 7311435
+    },
+    {
+      "date": "2025-06-04",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -110130,
+      "balance": 7201305
+    },
+    {
+      "date": "2025-06-08",
+      "description": "FEDEX OFFICE PRINT #2201 CARD PURCHASE",
+      "amount": -2728,
+      "balance": 7198577
+    },
+    {
+      "date": "2025-06-10",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 696,
+      "balance": 7199273
+    },
+    {
+      "date": "2025-06-11",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -12866,
+      "balance": 7186407
+    },
+    {
+      "date": "2025-06-12",
+      "description": "GUSTO PAYROLL TAX DEBIT ACH DEBIT REF 991827",
+      "amount": -109735,
+      "balance": 7076672
+    },
+    {
+      "date": "2025-06-13",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 2032,
+      "balance": 7078704
+    },
+    {
+      "date": "2025-06-14",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -3096,
+      "balance": 7075608
+    },
+    {
+      "date": "2025-06-14",
+      "description": "TRADER JOES #148 SEATTLE WA DEBIT CARD PURCHASE",
+      "amount": -9744,
+      "balance": 7065864
+    },
+    {
+      "date": "2025-06-15",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -969,
+      "balance": 7064895
+    },
+    {
+      "date": "2025-06-16",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -2463,
+      "balance": 7062432
+    },
+    {
+      "date": "2025-06-17",
+      "description": "STAPLES 00345 OFFICE SUPPLIES POS PURCHASE",
+      "amount": -15496,
+      "balance": 7046936
+    },
+    {
+      "date": "2025-06-18",
+      "description": "SHELL OIL 57442109800",
+      "amount": -8060,
+      "balance": 7038876
+    },
+    {
+      "date": "2025-06-18",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 91386,
+      "balance": 7130262
+    },
+    {
+      "date": "2025-06-19",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -29195,
+      "balance": 7101067
+    },
+    {
+      "date": "2025-06-21",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1535,
+      "balance": 7099532
+    },
+    {
+      "date": "2025-06-22",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 226490,
+      "balance": 7326022
+    },
+    {
+      "date": "2025-06-23",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -1094,
+      "balance": 7324928
+    },
+    {
+      "date": "2025-06-23",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -18698,
+      "balance": 7306230
+    },
+    {
+      "date": "2025-06-23",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -22784,
+      "balance": 7283446
+    },
+    {
+      "date": "2025-06-24",
+      "description": "DIRECT DEPOSIT PAYROLL NORTHWIND SYSTEMS INC",
+      "amount": 399788,
+      "balance": 7683234
+    },
+    {
+      "date": "2025-06-25",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 69987,
+      "balance": 7753221
+    },
+    {
+      "date": "2025-06-26",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -48643,
+      "balance": 7704578
+    },
+    {
+      "date": "2025-06-27",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -3936,
+      "balance": 7700642
+    },
+    {
+      "date": "2025-06-27",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -37592,
+      "balance": 7663050
+    },
+    {
+      "date": "2025-06-28",
+      "description": "SHELL OIL 57442109800",
+      "amount": -6094,
+      "balance": 7656956
+    }
+  ]
+}

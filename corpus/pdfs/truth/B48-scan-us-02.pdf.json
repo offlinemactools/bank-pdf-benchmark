@@ -1,0 +1,267 @@
+{
+  "kind": "statement",
+  "file": "B48-scan-us-02.pdf",
+  "family": "scanned_150dpi",
+  "institution": "Alder Creek Bank",
+  "accountType": "checking",
+  "currency": "USD",
+  "periodStart": "2026-02-01",
+  "periodEnd": "2026-02-28",
+  "opening": 2748163,
+  "closing": 4734097,
+  "balanceDirection": 1,
+  "scanned": true,
+  "pages": 2,
+  "edgeCases": [
+    "wrapped 2-line descriptions",
+    "150-DPI raster scan, +/-0.5deg skew, JPEG noise, 0 text layer"
+  ],
+  "transactions": [
+    {
+      "date": "2026-02-02",
+      "description": "INTEREST PAID ON BALANCE MONTHLY APY CREDIT",
+      "amount": 3519,
+      "balance": 2751682
+    },
+    {
+      "date": "2026-02-04",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -5598,
+      "balance": 2746084
+    },
+    {
+      "date": "2026-02-04",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 314235,
+      "balance": 3060319
+    },
+    {
+      "date": "2026-02-05",
+      "description": "WIRE TRANSFER CLIENT RETAINER BRIGHTLINE ANALYTICS LLC",
+      "amount": 191035,
+      "balance": 3251354
+    },
+    {
+      "date": "2026-02-05",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 387580,
+      "balance": 3638934
+    },
+    {
+      "date": "2026-02-06",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 375167,
+      "balance": 4014101
+    },
+    {
+      "date": "2026-02-07",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -43547,
+      "balance": 3970554
+    },
+    {
+      "date": "2026-02-07",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 318255,
+      "balance": 4288809
+    },
+    {
+      "date": "2026-02-08",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -12475,
+      "balance": 4276334
+    },
+    {
+      "date": "2026-02-09",
+      "description": "MOBILE CHECK DEPOSIT #1042 CLEARED FUNDS",
+      "amount": 126554,
+      "balance": 4402888
+    },
+    {
+      "date": "2026-02-09",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -16412,
+      "balance": 4386476
+    },
+    {
+      "date": "2026-02-09",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -11783,
+      "balance": 4374693
+    },
+    {
+      "date": "2026-02-10",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -10484,
+      "balance": 4364209
+    },
+    {
+      "date": "2026-02-11",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -9600,
+      "balance": 4354609
+    },
+    {
+      "date": "2026-02-12",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -45968,
+      "balance": 4308641
+    },
+    {
+      "date": "2026-02-13",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -7858,
+      "balance": 4300783
+    },
+    {
+      "date": "2026-02-14",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 2208,
+      "balance": 4302991
+    },
+    {
+      "date": "2026-02-14",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -53424,
+      "balance": 4249567
+    },
+    {
+      "date": "2026-02-14",
+      "description": "GUSTO PAYROLL TAX DEBIT ACH DEBIT REF 991827",
+      "amount": -116328,
+      "balance": 4133239
+    },
+    {
+      "date": "2026-02-15",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -4831,
+      "balance": 4128408
+    },
+    {
+      "date": "2026-02-15",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -16933,
+      "balance": 4111475
+    },
+    {
+      "date": "2026-02-16",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -5977,
+      "balance": 4105498
+    },
+    {
+      "date": "2026-02-16",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -46110,
+      "balance": 4059388
+    },
+    {
+      "date": "2026-02-16",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 131505,
+      "balance": 4190893
+    },
+    {
+      "date": "2026-02-17",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA DEBIT CARD PURCHASE",
+      "amount": -20111,
+      "balance": 4170782
+    },
+    {
+      "date": "2026-02-17",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 114169,
+      "balance": 4284951
+    },
+    {
+      "date": "2026-02-17",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -13098,
+      "balance": 4271853
+    },
+    {
+      "date": "2026-02-18",
+      "description": "STAPLES 00345 OFFICE SUPPLIES POS PURCHASE",
+      "amount": -1612,
+      "balance": 4270241
+    },
+    {
+      "date": "2026-02-19",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -19028,
+      "balance": 4251213
+    },
+    {
+      "date": "2026-02-19",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 2236,
+      "balance": 4253449
+    },
+    {
+      "date": "2026-02-19",
+      "description": "DIRECT DEPOSIT PAYROLL NORTHWIND SYSTEMS INC",
+      "amount": 369161,
+      "balance": 4622610
+    },
+    {
+      "date": "2026-02-19",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -5857,
+      "balance": 4616753
+    },
+    {
+      "date": "2026-02-20",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 3668,
+      "balance": 4620421
+    },
+    {
+      "date": "2026-02-21",
+      "description": "MOBILE CHECK DEPOSIT #1042 CLEARED FUNDS",
+      "amount": 84629,
+      "balance": 4705050
+    },
+    {
+      "date": "2026-02-22",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -2077,
+      "balance": 4702973
+    },
+    {
+      "date": "2026-02-24",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -2730,
+      "balance": 4700243
+    },
+    {
+      "date": "2026-02-24",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -6865,
+      "balance": 4693378
+    },
+    {
+      "date": "2026-02-25",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 240511,
+      "balance": 4933889
+    },
+    {
+      "date": "2026-02-25",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -13135,
+      "balance": 4920754
+    },
+    {
+      "date": "2026-02-26",
+      "description": "GUSTO PAYROLL TAX DEBIT ACH DEBIT REF 991827",
+      "amount": -179557,
+      "balance": 4741197
+    },
+    {
+      "date": "2026-02-28",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -7100,
+      "balance": 4734097
+    }
+  ]
+}

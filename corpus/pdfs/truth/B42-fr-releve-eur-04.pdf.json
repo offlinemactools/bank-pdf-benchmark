@@ -1,0 +1,232 @@
+{
+  "kind": "statement",
+  "file": "B42-fr-releve-eur-04.pdf",
+  "family": "fr_releve_eur",
+  "institution": "Credit Maritime Atlantique",
+  "accountType": "checking",
+  "currency": "EUR",
+  "periodStart": "2025-11-01",
+  "periodEnd": "2025-11-30",
+  "opening": 941382,
+  "closing": 1619017,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 2,
+  "edgeCases": [
+    "French space thousands separator + decimal comma (1 234,56)",
+    "unsigned Debit / Credit columns",
+    "DD/MM/YYYY European dates"
+  ],
+  "transactions": [
+    {
+      "date": "2025-11-01",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 172315
+    },
+    {
+      "date": "2025-11-01",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -11486
+    },
+    {
+      "date": "2025-11-01",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 106370
+    },
+    {
+      "date": "2025-11-03",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -128139
+    },
+    {
+      "date": "2025-11-04",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -7115
+    },
+    {
+      "date": "2025-11-05",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -172348
+    },
+    {
+      "date": "2025-11-05",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -17752
+    },
+    {
+      "date": "2025-11-06",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -16991
+    },
+    {
+      "date": "2025-11-06",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -8461
+    },
+    {
+      "date": "2025-11-07",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 102303
+    },
+    {
+      "date": "2025-11-08",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -24105
+    },
+    {
+      "date": "2025-11-08",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -6203
+    },
+    {
+      "date": "2025-11-09",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -8509
+    },
+    {
+      "date": "2025-11-09",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -1701
+    },
+    {
+      "date": "2025-11-09",
+      "description": "PRELEVEMENT SEPA ORANGE PRO FIBRE BUREAU REF 8821",
+      "amount": -5626
+    },
+    {
+      "date": "2025-11-10",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -165496
+    },
+    {
+      "date": "2025-11-11",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 119794
+    },
+    {
+      "date": "2025-11-11",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 68864
+    },
+    {
+      "date": "2025-11-13",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -12186
+    },
+    {
+      "date": "2025-11-13",
+      "description": "PRELEVEMENT SEPA ORANGE PRO FIBRE BUREAU REF 8821",
+      "amount": -7357
+    },
+    {
+      "date": "2025-11-15",
+      "description": "CARTE X4921 SNCF CONNECT PARIS BILLET TGV 88412",
+      "amount": -9888
+    },
+    {
+      "date": "2025-11-15",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -21423
+    },
+    {
+      "date": "2025-11-15",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -11654
+    },
+    {
+      "date": "2025-11-16",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 167705
+    },
+    {
+      "date": "2025-11-17",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -165450
+    },
+    {
+      "date": "2025-11-18",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -16610
+    },
+    {
+      "date": "2025-11-18",
+      "description": "VIREMENT SEPA ATELIER RHONE SAS FACTURE F-2026-088",
+      "amount": 282093
+    },
+    {
+      "date": "2025-11-19",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -10509
+    },
+    {
+      "date": "2025-11-20",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -3950
+    },
+    {
+      "date": "2025-11-20",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -8242
+    },
+    {
+      "date": "2025-11-21",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 183304
+    },
+    {
+      "date": "2025-11-21",
+      "description": "CARTE X4921 SNCF CONNECT PARIS BILLET TGV 88412",
+      "amount": -10204
+    },
+    {
+      "date": "2025-11-22",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -7479
+    },
+    {
+      "date": "2025-11-22",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -127131
+    },
+    {
+      "date": "2025-11-23",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -4847
+    },
+    {
+      "date": "2025-11-25",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -740
+    },
+    {
+      "date": "2025-11-25",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -7951
+    },
+    {
+      "date": "2025-11-26",
+      "description": "VIREMENT SEPA ATELIER RHONE SAS FACTURE F-2026-088",
+      "amount": 154939
+    },
+    {
+      "date": "2025-11-26",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 124730
+    },
+    {
+      "date": "2025-11-29",
+      "description": "PRELEVEMENT SEPA ORANGE PRO FIBRE BUREAU REF 8821",
+      "amount": -8562
+    },
+    {
+      "date": "2025-11-30",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 204725
+    },
+    {
+      "date": "2025-11-30",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -1392
+    }
+  ]
+}

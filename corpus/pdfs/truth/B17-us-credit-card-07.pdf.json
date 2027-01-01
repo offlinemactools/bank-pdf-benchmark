@@ -1,0 +1,287 @@
+{
+  "kind": "statement",
+  "file": "B17-us-credit-card-07.pdf",
+  "family": "us_credit_card",
+  "institution": "Granite Ridge Visa",
+  "accountType": "credit_card",
+  "currency": "USD",
+  "periodStart": "2025-09-05",
+  "periodEnd": "2025-10-04",
+  "opening": 164337,
+  "closing": 1223428,
+  "balanceDirection": -1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "credit card liability sign convention (charges positive on PDF, payments negative)",
+    "dual date columns (Trans Date + Post Date without year)",
+    "split Payments vs Purchases sections"
+  ],
+  "transactions": [
+    {
+      "date": "2025-09-05",
+      "description": "ZOOM.US 888-799-9666 CA RECURRING CHARGE",
+      "amount": -3764
+    },
+    {
+      "date": "2025-09-06",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -10453
+    },
+    {
+      "date": "2025-09-06",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -7260
+    },
+    {
+      "date": "2025-09-06",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -20034
+    },
+    {
+      "date": "2025-09-06",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -27973
+    },
+    {
+      "date": "2025-09-07",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -16393
+    },
+    {
+      "date": "2025-09-07",
+      "description": "SHELL OIL 57442109800",
+      "amount": -5643
+    },
+    {
+      "date": "2025-09-09",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -2248
+    },
+    {
+      "date": "2025-09-11",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -213640
+    },
+    {
+      "date": "2025-09-12",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -17054
+    },
+    {
+      "date": "2025-09-13",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -3455
+    },
+    {
+      "date": "2025-09-13",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -3213
+    },
+    {
+      "date": "2025-09-14",
+      "description": "DELTA AIR LINES ATLANTA GA TICKET 0062394810294",
+      "amount": -27562
+    },
+    {
+      "date": "2025-09-14",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -6858
+    },
+    {
+      "date": "2025-09-15",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -12245
+    },
+    {
+      "date": "2025-09-15",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -8051
+    },
+    {
+      "date": "2025-09-16",
+      "description": "HOME DEPOT #4702 AUSTIN TX DEBIT PURCHASE",
+      "amount": -13374
+    },
+    {
+      "date": "2025-09-17",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -2933
+    },
+    {
+      "date": "2025-09-18",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -2881
+    },
+    {
+      "date": "2025-09-18",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -6266
+    },
+    {
+      "date": "2025-09-19",
+      "description": "STAPLES 00345 OFFICE SUPPLIES POS PURCHASE",
+      "amount": -8682
+    },
+    {
+      "date": "2025-09-20",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -30323
+    },
+    {
+      "date": "2025-09-22",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -17972
+    },
+    {
+      "date": "2025-09-22",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -11689
+    },
+    {
+      "date": "2025-09-23",
+      "description": "DELTA AIR LINES ATLANTA GA TICKET 0062394810294",
+      "amount": -21955
+    },
+    {
+      "date": "2025-09-23",
+      "description": "DELTA AIR LINES CREDIT",
+      "amount": 9217
+    },
+    {
+      "date": "2025-09-24",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -9559
+    },
+    {
+      "date": "2025-09-24",
+      "description": "DELTA AIR LINES CREDIT",
+      "amount": 9862
+    },
+    {
+      "date": "2025-09-25",
+      "description": "FEDEX OFFICE PRINT #2201 CARD PURCHASE",
+      "amount": -2951
+    },
+    {
+      "date": "2025-09-25",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -21739
+    },
+    {
+      "date": "2025-09-25",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -1886
+    },
+    {
+      "date": "2025-09-26",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -17204
+    },
+    {
+      "date": "2025-09-26",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -1309
+    },
+    {
+      "date": "2025-09-26",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1818
+    },
+    {
+      "date": "2025-09-26",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -8113
+    },
+    {
+      "date": "2025-09-27",
+      "description": "DELTA AIR LINES CREDIT",
+      "amount": 13351
+    },
+    {
+      "date": "2025-09-27",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -187014
+    },
+    {
+      "date": "2025-09-27",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -27112
+    },
+    {
+      "date": "2025-09-27",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -13735
+    },
+    {
+      "date": "2025-09-27",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -44741
+    },
+    {
+      "date": "2025-09-28",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA RECURRING CARD PMT",
+      "amount": -24938
+    },
+    {
+      "date": "2025-09-28",
+      "description": "SHELL OIL 57442109800",
+      "amount": -7806
+    },
+    {
+      "date": "2025-09-28",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -20582
+    },
+    {
+      "date": "2025-09-29",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -16074
+    },
+    {
+      "date": "2025-09-30",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -45243
+    },
+    {
+      "date": "2025-09-30",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -16067
+    },
+    {
+      "date": "2025-10-02",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -4170
+    },
+    {
+      "date": "2025-10-02",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -1715
+    },
+    {
+      "date": "2025-10-03",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -3624
+    },
+    {
+      "date": "2025-10-03",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -2403
+    },
+    {
+      "date": "2025-10-03",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -6921
+    },
+    {
+      "date": "2025-10-04",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -94989
+    },
+    {
+      "date": "2025-10-04",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -7887
+    }
+  ]
+}

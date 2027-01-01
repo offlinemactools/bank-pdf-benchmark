@@ -1,0 +1,362 @@
+{
+  "kind": "statement",
+  "file": "B14-us-credit-card-04.pdf",
+  "family": "us_credit_card",
+  "institution": "Bayview Corporate Card",
+  "accountType": "credit_card",
+  "currency": "USD",
+  "periodStart": "2025-06-05",
+  "periodEnd": "2025-07-04",
+  "opening": 325702,
+  "closing": 1966246,
+  "balanceDirection": -1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "credit card liability sign convention (charges positive on PDF, payments negative)",
+    "dual date columns (Trans Date + Post Date without year)",
+    "split Payments vs Purchases sections"
+  ],
+  "transactions": [
+    {
+      "date": "2025-06-05",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA DEBIT CARD PURCHASE",
+      "amount": -12527
+    },
+    {
+      "date": "2025-06-05",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -7558
+    },
+    {
+      "date": "2025-06-07",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -20158
+    },
+    {
+      "date": "2025-06-07",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -7943
+    },
+    {
+      "date": "2025-06-07",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -3839
+    },
+    {
+      "date": "2025-06-09",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -25628
+    },
+    {
+      "date": "2025-06-09",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -7134
+    },
+    {
+      "date": "2025-06-09",
+      "description": "SHELL OIL 57442109800",
+      "amount": -7972
+    },
+    {
+      "date": "2025-06-10",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -4581
+    },
+    {
+      "date": "2025-06-10",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -14517
+    },
+    {
+      "date": "2025-06-11",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -40507
+    },
+    {
+      "date": "2025-06-11",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -1078
+    },
+    {
+      "date": "2025-06-11",
+      "description": "TRADER JOES #148 SEATTLE WA DEBIT CARD PURCHASE",
+      "amount": -4642
+    },
+    {
+      "date": "2025-06-12",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -21498
+    },
+    {
+      "date": "2025-06-12",
+      "description": "AMAZON MKTPL REFUND WA",
+      "amount": 6189
+    },
+    {
+      "date": "2025-06-12",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -16692
+    },
+    {
+      "date": "2025-06-12",
+      "description": "AMAZON MKTPL REFUND WA MERCHANT CREDIT",
+      "amount": 5776
+    },
+    {
+      "date": "2025-06-12",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -8770
+    },
+    {
+      "date": "2025-06-13",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -2411
+    },
+    {
+      "date": "2025-06-14",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -27254
+    },
+    {
+      "date": "2025-06-15",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -19299
+    },
+    {
+      "date": "2025-06-15",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -9693
+    },
+    {
+      "date": "2025-06-15",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -12223
+    },
+    {
+      "date": "2025-06-16",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -7153
+    },
+    {
+      "date": "2025-06-16",
+      "description": "HOME DEPOT #4702 AUSTIN TX DEBIT PURCHASE",
+      "amount": -24907
+    },
+    {
+      "date": "2025-06-17",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -7860
+    },
+    {
+      "date": "2025-06-17",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -17493
+    },
+    {
+      "date": "2025-06-18",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -132591
+    },
+    {
+      "date": "2025-06-18",
+      "description": "DELTA AIR LINES CREDIT FARE ADJUSTMENT",
+      "amount": 8821
+    },
+    {
+      "date": "2025-06-18",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -3483
+    },
+    {
+      "date": "2025-06-18",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1180
+    },
+    {
+      "date": "2025-06-19",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -3622
+    },
+    {
+      "date": "2025-06-19",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -2143
+    },
+    {
+      "date": "2025-06-19",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -35161
+    },
+    {
+      "date": "2025-06-19",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -8152
+    },
+    {
+      "date": "2025-06-21",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -23939
+    },
+    {
+      "date": "2025-06-21",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -7564
+    },
+    {
+      "date": "2025-06-22",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -12160
+    },
+    {
+      "date": "2025-06-22",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -8899
+    },
+    {
+      "date": "2025-06-23",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -7774
+    },
+    {
+      "date": "2025-06-23",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -185975
+    },
+    {
+      "date": "2025-06-23",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -130538
+    },
+    {
+      "date": "2025-06-24",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -173032
+    },
+    {
+      "date": "2025-06-24",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -21236
+    },
+    {
+      "date": "2025-06-25",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -1433
+    },
+    {
+      "date": "2025-06-25",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -25796
+    },
+    {
+      "date": "2025-06-25",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -3324
+    },
+    {
+      "date": "2025-06-26",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -3860
+    },
+    {
+      "date": "2025-06-26",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -227821
+    },
+    {
+      "date": "2025-06-26",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -239074
+    },
+    {
+      "date": "2025-06-27",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -1613
+    },
+    {
+      "date": "2025-06-27",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -4179
+    },
+    {
+      "date": "2025-06-27",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -34577
+    },
+    {
+      "date": "2025-06-27",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -2966
+    },
+    {
+      "date": "2025-06-28",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -24256
+    },
+    {
+      "date": "2025-06-28",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -15472
+    },
+    {
+      "date": "2025-06-29",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -16188
+    },
+    {
+      "date": "2025-06-29",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -43562
+    },
+    {
+      "date": "2025-06-30",
+      "description": "AUTOPAY PAYMENT - THANK YOU",
+      "amount": 194158
+    },
+    {
+      "date": "2025-06-30",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -23552
+    },
+    {
+      "date": "2025-07-02",
+      "description": "AUTOPAY PAYMENT - THANK YOU ONLINE ACH PAYMENT",
+      "amount": 100013
+    },
+    {
+      "date": "2025-07-03",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -33968
+    },
+    {
+      "date": "2025-07-03",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -10698
+    },
+    {
+      "date": "2025-07-03",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -3296
+    },
+    {
+      "date": "2025-07-03",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -5593
+    },
+    {
+      "date": "2025-07-03",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -41555
+    },
+    {
+      "date": "2025-07-04",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -58767
+    },
+    {
+      "date": "2025-07-04",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -43165
+    }
+  ]
+}

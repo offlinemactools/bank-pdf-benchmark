@@ -1,0 +1,477 @@
+{
+  "kind": "statement",
+  "file": "B09-us-checking-09.pdf",
+  "family": "us_checking",
+  "institution": "Alder Creek Bank",
+  "accountType": "checking",
+  "currency": "USD",
+  "periodStart": "2025-09-01",
+  "periodEnd": "2025-09-30",
+  "opening": 2485552,
+  "closing": 3049230,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "negative amounts in parentheses (123.45)",
+    "wrapped 2-line descriptions"
+  ],
+  "transactions": [
+    {
+      "date": "2025-09-01",
+      "description": "TRADER JOES #148 SEATTLE WA DEBIT CARD PURCHASE",
+      "amount": -3223,
+      "balance": 2482329
+    },
+    {
+      "date": "2025-09-01",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -3762,
+      "balance": 2478567
+    },
+    {
+      "date": "2025-09-02",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 133670,
+      "balance": 2612237
+    },
+    {
+      "date": "2025-09-02",
+      "description": "STAPLES 00345 OFFICE SUPPLIES POS PURCHASE",
+      "amount": -15825,
+      "balance": 2596412
+    },
+    {
+      "date": "2025-09-02",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 331937,
+      "balance": 2928349
+    },
+    {
+      "date": "2025-09-03",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -21675,
+      "balance": 2906674
+    },
+    {
+      "date": "2025-09-03",
+      "description": "MOBILE CHECK DEPOSIT #1042 CLEARED FUNDS",
+      "amount": 68088,
+      "balance": 2974762
+    },
+    {
+      "date": "2025-09-03",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1582,
+      "balance": 2973180
+    },
+    {
+      "date": "2025-09-04",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -1636,
+      "balance": 2971544
+    },
+    {
+      "date": "2025-09-04",
+      "description": "ACH CREDIT STRIPE PAYOUT SETTLEMENT BATCH 2026",
+      "amount": 140322,
+      "balance": 3111866
+    },
+    {
+      "date": "2025-09-06",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -13311,
+      "balance": 3098555
+    },
+    {
+      "date": "2025-09-06",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -2708,
+      "balance": 3095847
+    },
+    {
+      "date": "2025-09-07",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA CARD PURCHASE 4821",
+      "amount": -5208,
+      "balance": 3090639
+    },
+    {
+      "date": "2025-09-07",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -3042,
+      "balance": 3087597
+    },
+    {
+      "date": "2025-09-07",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -9839,
+      "balance": 3077758
+    },
+    {
+      "date": "2025-09-08",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -8758,
+      "balance": 3069000
+    },
+    {
+      "date": "2025-09-08",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 3772,
+      "balance": 3072772
+    },
+    {
+      "date": "2025-09-08",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 158535,
+      "balance": 3231307
+    },
+    {
+      "date": "2025-09-09",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -9467,
+      "balance": 3221840
+    },
+    {
+      "date": "2025-09-09",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -225497,
+      "balance": 2996343
+    },
+    {
+      "date": "2025-09-09",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -1697,
+      "balance": 2994646
+    },
+    {
+      "date": "2025-09-09",
+      "description": "DELTA AIR LINES ATLANTA GA TICKET 0062394810294",
+      "amount": -32747,
+      "balance": 2961899
+    },
+    {
+      "date": "2025-09-10",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -21667,
+      "balance": 2940232
+    },
+    {
+      "date": "2025-09-10",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 309847,
+      "balance": 3250079
+    },
+    {
+      "date": "2025-09-11",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -2107,
+      "balance": 3247972
+    },
+    {
+      "date": "2025-09-12",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -9453,
+      "balance": 3238519
+    },
+    {
+      "date": "2025-09-12",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -16999,
+      "balance": 3221520
+    },
+    {
+      "date": "2025-09-13",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -31251,
+      "balance": 3190269
+    },
+    {
+      "date": "2025-09-13",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -237338,
+      "balance": 2952931
+    },
+    {
+      "date": "2025-09-13",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -20209,
+      "balance": 2932722
+    },
+    {
+      "date": "2025-09-13",
+      "description": "INTEREST PAID ON BALANCE MONTHLY APY CREDIT",
+      "amount": 3143,
+      "balance": 2935865
+    },
+    {
+      "date": "2025-09-13",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -26725,
+      "balance": 2909140
+    },
+    {
+      "date": "2025-09-13",
+      "description": "SHELL OIL 57442109800",
+      "amount": -7937,
+      "balance": 2901203
+    },
+    {
+      "date": "2025-09-13",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -10114,
+      "balance": 2891089
+    },
+    {
+      "date": "2025-09-14",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -31312,
+      "balance": 2859777
+    },
+    {
+      "date": "2025-09-14",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -10433,
+      "balance": 2849344
+    },
+    {
+      "date": "2025-09-14",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA RECURRING CARD PMT",
+      "amount": -24756,
+      "balance": 2824588
+    },
+    {
+      "date": "2025-09-15",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 85975,
+      "balance": 2910563
+    },
+    {
+      "date": "2025-09-15",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -10620,
+      "balance": 2899943
+    },
+    {
+      "date": "2025-09-16",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA RECURRING CARD PMT",
+      "amount": -6386,
+      "balance": 2893557
+    },
+    {
+      "date": "2025-09-16",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -20609,
+      "balance": 2872948
+    },
+    {
+      "date": "2025-09-16",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -10027,
+      "balance": 2862921
+    },
+    {
+      "date": "2025-09-16",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -15138,
+      "balance": 2847783
+    },
+    {
+      "date": "2025-09-16",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -8357,
+      "balance": 2839426
+    },
+    {
+      "date": "2025-09-17",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 294033,
+      "balance": 3133459
+    },
+    {
+      "date": "2025-09-17",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -229392,
+      "balance": 2904067
+    },
+    {
+      "date": "2025-09-17",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -47408,
+      "balance": 2856659
+    },
+    {
+      "date": "2025-09-18",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -114676,
+      "balance": 2741983
+    },
+    {
+      "date": "2025-09-20",
+      "description": "BLUE HERON ROASTERS CAFE CONTACTLESS CARD",
+      "amount": -2347,
+      "balance": 2739636
+    },
+    {
+      "date": "2025-09-20",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -8446,
+      "balance": 2731190
+    },
+    {
+      "date": "2025-09-21",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 146122,
+      "balance": 2877312
+    },
+    {
+      "date": "2025-09-21",
+      "description": "WIRE TRANSFER CLIENT RETAINER BRIGHTLINE ANALYTICS LLC",
+      "amount": 217062,
+      "balance": 3094374
+    },
+    {
+      "date": "2025-09-21",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 86844,
+      "balance": 3181218
+    },
+    {
+      "date": "2025-09-22",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -208902,
+      "balance": 2972316
+    },
+    {
+      "date": "2025-09-22",
+      "description": "MOBILE CHECK DEPOSIT #1042 CLEARED FUNDS",
+      "amount": 117710,
+      "balance": 3090026
+    },
+    {
+      "date": "2025-09-22",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -111247,
+      "balance": 2978779
+    },
+    {
+      "date": "2025-09-22",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -24162,
+      "balance": 2954617
+    },
+    {
+      "date": "2025-09-22",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR POS DEBIT CARD 4821",
+      "amount": -16428,
+      "balance": 2938189
+    },
+    {
+      "date": "2025-09-22",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 350633,
+      "balance": 3288822
+    },
+    {
+      "date": "2025-09-22",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -43470,
+      "balance": 3245352
+    },
+    {
+      "date": "2025-09-25",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -5273,
+      "balance": 3240079
+    },
+    {
+      "date": "2025-09-25",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -2219,
+      "balance": 3237860
+    },
+    {
+      "date": "2025-09-26",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -21350,
+      "balance": 3216510
+    },
+    {
+      "date": "2025-09-26",
+      "description": "TRADER JOES #148 SEATTLE WA DEBIT CARD PURCHASE",
+      "amount": -10233,
+      "balance": 3206277
+    },
+    {
+      "date": "2025-09-26",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -6986,
+      "balance": 3199291
+    },
+    {
+      "date": "2025-09-27",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 1625,
+      "balance": 3200916
+    },
+    {
+      "date": "2025-09-27",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -9289,
+      "balance": 3191627
+    },
+    {
+      "date": "2025-09-27",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -2270,
+      "balance": 3189357
+    },
+    {
+      "date": "2025-09-27",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -214194,
+      "balance": 2975163
+    },
+    {
+      "date": "2025-09-28",
+      "description": "MOBILE CHECK DEPOSIT #1042 CLEARED FUNDS",
+      "amount": 58218,
+      "balance": 3033381
+    },
+    {
+      "date": "2025-09-28",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -28724,
+      "balance": 3004657
+    },
+    {
+      "date": "2025-09-29",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -6553,
+      "balance": 2998104
+    },
+    {
+      "date": "2025-09-29",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 63676,
+      "balance": 3061780
+    },
+    {
+      "date": "2025-09-29",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -850,
+      "balance": 3060930
+    },
+    {
+      "date": "2025-09-30",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -10022,
+      "balance": 3050908
+    },
+    {
+      "date": "2025-09-30",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -1678,
+      "balance": 3049230
+    }
+  ]
+}

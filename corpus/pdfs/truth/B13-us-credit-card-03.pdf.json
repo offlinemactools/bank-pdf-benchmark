@@ -1,0 +1,257 @@
+{
+  "kind": "statement",
+  "file": "B13-us-credit-card-03.pdf",
+  "family": "us_credit_card",
+  "institution": "Granite Ridge Visa",
+  "accountType": "credit_card",
+  "currency": "USD",
+  "periodStart": "2025-05-05",
+  "periodEnd": "2025-06-03",
+  "opening": 140638,
+  "closing": 1177580,
+  "balanceDirection": -1,
+  "scanned": false,
+  "pages": 2,
+  "edgeCases": [
+    "credit card liability sign convention (charges positive on PDF, payments negative)",
+    "dual date columns (Trans Date + Post Date without year)",
+    "split Payments vs Purchases sections"
+  ],
+  "transactions": [
+    {
+      "date": "2025-05-06",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -14995
+    },
+    {
+      "date": "2025-05-08",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -3398
+    },
+    {
+      "date": "2025-05-08",
+      "description": "SHELL OIL 57442109800",
+      "amount": -7988
+    },
+    {
+      "date": "2025-05-09",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -946
+    },
+    {
+      "date": "2025-05-10",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -17777
+    },
+    {
+      "date": "2025-05-10",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -6190
+    },
+    {
+      "date": "2025-05-11",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -16414
+    },
+    {
+      "date": "2025-05-12",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -6924
+    },
+    {
+      "date": "2025-05-13",
+      "description": "AMAZON MKTPL REFUND WA MERCHANT CREDIT",
+      "amount": 2515
+    },
+    {
+      "date": "2025-05-13",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -3096
+    },
+    {
+      "date": "2025-05-13",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -4154
+    },
+    {
+      "date": "2025-05-14",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -224056
+    },
+    {
+      "date": "2025-05-15",
+      "description": "GITHUB INC HTTPSGITHUB.C CA MONTHLY SUBSCRIPTION",
+      "amount": -2510
+    },
+    {
+      "date": "2025-05-15",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -4446
+    },
+    {
+      "date": "2025-05-16",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -39504
+    },
+    {
+      "date": "2025-05-17",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -3997
+    },
+    {
+      "date": "2025-05-17",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -10933
+    },
+    {
+      "date": "2025-05-17",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -2200
+    },
+    {
+      "date": "2025-05-18",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -10507
+    },
+    {
+      "date": "2025-05-20",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -32982
+    },
+    {
+      "date": "2025-05-20",
+      "description": "AMAZON MKTPL REFUND WA MERCHANT CREDIT",
+      "amount": 2713
+    },
+    {
+      "date": "2025-05-21",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -43669
+    },
+    {
+      "date": "2025-05-22",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -34686
+    },
+    {
+      "date": "2025-05-22",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -3134
+    },
+    {
+      "date": "2025-05-22",
+      "description": "TRADER JOES #148 SEATTLE WA DEBIT CARD PURCHASE",
+      "amount": -5855
+    },
+    {
+      "date": "2025-05-23",
+      "description": "DELTA AIR LINES CREDIT",
+      "amount": 15303
+    },
+    {
+      "date": "2025-05-24",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -5581
+    },
+    {
+      "date": "2025-05-25",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -11659
+    },
+    {
+      "date": "2025-05-25",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -1535
+    },
+    {
+      "date": "2025-05-26",
+      "description": "DELTA AIR LINES CREDIT",
+      "amount": 15610
+    },
+    {
+      "date": "2025-05-26",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -12360
+    },
+    {
+      "date": "2025-05-26",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -6421
+    },
+    {
+      "date": "2025-05-27",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -19359
+    },
+    {
+      "date": "2025-05-27",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -15029
+    },
+    {
+      "date": "2025-05-28",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -3328
+    },
+    {
+      "date": "2025-05-28",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -14099
+    },
+    {
+      "date": "2025-05-29",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA CARD PURCHASE 4821",
+      "amount": -22068
+    },
+    {
+      "date": "2025-05-29",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -11499
+    },
+    {
+      "date": "2025-05-31",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -13181
+    },
+    {
+      "date": "2025-06-01",
+      "description": "AMAZON MKTPL REFUND WA",
+      "amount": 4012
+    },
+    {
+      "date": "2025-06-01",
+      "description": "TRADER JOES #148 SEATTLE WA DEBIT CARD PURCHASE",
+      "amount": -4008
+    },
+    {
+      "date": "2025-06-01",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -37156
+    },
+    {
+      "date": "2025-06-01",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -24773
+    },
+    {
+      "date": "2025-06-01",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -234721
+    },
+    {
+      "date": "2025-06-02",
+      "description": "TARGET T-1924 MINNEAPOLIS MN POS DEBIT",
+      "amount": -11805
+    },
+    {
+      "date": "2025-06-03",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -27331
+    },
+    {
+      "date": "2025-06-03",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -100821
+    }
+  ]
+}

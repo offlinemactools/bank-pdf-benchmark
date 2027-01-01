@@ -1,0 +1,273 @@
+{
+  "kind": "statement",
+  "file": "B28-de-giro-sh-04.pdf",
+  "family": "de_giro_sh",
+  "institution": "Rheinblick Volksbank eG",
+  "accountType": "checking",
+  "currency": "EUR",
+  "periodStart": "2025-07-01",
+  "periodEnd": "2025-07-31",
+  "opening": 996822,
+  "closing": 3768980,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "German Soll/Haben (S/H) suffix sign convention",
+    "European decimal comma 1.234,56",
+    "Buchung + Wertstellung dual DD.MM.YYYY dates",
+    "2-line Verwendungszweck descriptions"
+  ],
+  "transactions": [
+    {
+      "date": "2025-07-01",
+      "description": "Kartenzahlung EDEKA Center HafenCity Girocard kontaktlos Beleg 4491",
+      "amount": -6509
+    },
+    {
+      "date": "2025-07-01",
+      "description": "SEPA-Lastschrift Hetzner Online GmbH Rechnung 0482910 Cloud Server",
+      "amount": -9067
+    },
+    {
+      "date": "2025-07-01",
+      "description": "SEPA-Lastschrift Stadtwerke Elbtal GmbH Abschlag Strom/Gas Vertrag 772190",
+      "amount": -17684
+    },
+    {
+      "date": "2025-07-02",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 318862
+    },
+    {
+      "date": "2025-07-03",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 230838
+    },
+    {
+      "date": "2025-07-03",
+      "description": "Kartenzahlung EDEKA Center HafenCity Girocard kontaktlos Beleg 4491",
+      "amount": -5585
+    },
+    {
+      "date": "2025-07-04",
+      "description": "SEPA-Lastschrift Rossmann GmbH Filiale 0394 Einkauf",
+      "amount": -1807
+    },
+    {
+      "date": "2025-07-04",
+      "description": "SEPA-Lastschrift Rossmann GmbH Filiale 0394 Einkauf",
+      "amount": -3003
+    },
+    {
+      "date": "2025-07-04",
+      "description": "Kartenzahlung DB Vertrieb GmbH ICE Ticket Hamburg-Muenchen",
+      "amount": -11792
+    },
+    {
+      "date": "2025-07-05",
+      "description": "Kartenzahlung EDEKA Center HafenCity Girocard kontaktlos Beleg 4491",
+      "amount": -6688
+    },
+    {
+      "date": "2025-07-05",
+      "description": "Kartenzahlung Baeckerei Lindner OHG Kontaktlos Terminal 04",
+      "amount": -1675
+    },
+    {
+      "date": "2025-07-05",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 349620
+    },
+    {
+      "date": "2025-07-07",
+      "description": "Kartenzahlung DB Vertrieb GmbH ICE Ticket Hamburg-Muenchen",
+      "amount": -10982
+    },
+    {
+      "date": "2025-07-08",
+      "description": "SEPA-Gutschrift Alster Digital GmbH Projektabschlag Q1 Vertrag 88",
+      "amount": 194257
+    },
+    {
+      "date": "2025-07-08",
+      "description": "SEPA-Gutschrift Alster Digital GmbH Projektabschlag Q1 Vertrag 88",
+      "amount": 150233
+    },
+    {
+      "date": "2025-07-09",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 193575
+    },
+    {
+      "date": "2025-07-11",
+      "description": "SEPA-Ueberweisung Hausverwaltung Kroeger KG Dauerauftrag Miete Bueroeinheit 3B",
+      "amount": -139049
+    },
+    {
+      "date": "2025-07-11",
+      "description": "SEPA-Lastschrift REWE Markt GmbH Filiale 4021 Einkauf Girocard End-to-End-Ref 2026-8841",
+      "amount": -5992
+    },
+    {
+      "date": "2025-07-12",
+      "description": "SEPA-Lastschrift Hetzner Online GmbH Rechnung 0482910 Cloud Server",
+      "amount": -6333
+    },
+    {
+      "date": "2025-07-12",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 380103
+    },
+    {
+      "date": "2025-07-12",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 357348
+    },
+    {
+      "date": "2025-07-13",
+      "description": "SEPA-Lastschrift DATEV eG Nuernberg Software-Service Mandant 1094",
+      "amount": -7446
+    },
+    {
+      "date": "2025-07-13",
+      "description": "SEPA-Lastschrift Deutsche Telekom AG Kundennummer 48291044 Festnetz/Mobil",
+      "amount": -7467
+    },
+    {
+      "date": "2025-07-14",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 240101
+    },
+    {
+      "date": "2025-07-16",
+      "description": "Kartenzahlung EDEKA Center HafenCity Girocard kontaktlos Beleg 4491",
+      "amount": -1536
+    },
+    {
+      "date": "2025-07-17",
+      "description": "SEPA-Lastschrift Allianz Versicherungs-AG Betriebshaftpflicht Police 88120",
+      "amount": -9278
+    },
+    {
+      "date": "2025-07-18",
+      "description": "SEPA-Lastschrift Stadtwerke Elbtal GmbH Abschlag Strom/Gas Vertrag 772190",
+      "amount": -16578
+    },
+    {
+      "date": "2025-07-18",
+      "description": "Zinsgutschrift Tageskonto Quartalsabrechnung",
+      "amount": 1385
+    },
+    {
+      "date": "2025-07-19",
+      "description": "SEPA-Ueberweisung Hausverwaltung Kroeger KG Dauerauftrag Miete Bueroeinheit 3B",
+      "amount": -115264
+    },
+    {
+      "date": "2025-07-20",
+      "description": "SEPA-Lastschrift DATEV eG Nuernberg Software-Service Mandant 1094",
+      "amount": -14708
+    },
+    {
+      "date": "2025-07-21",
+      "description": "SEPA-Lastschrift Stadtwerke Elbtal GmbH Abschlag Strom/Gas Vertrag 772190",
+      "amount": -19300
+    },
+    {
+      "date": "2025-07-21",
+      "description": "Kartenzahlung Baeckerei Lindner OHG Kontaktlos Terminal 04",
+      "amount": -1920
+    },
+    {
+      "date": "2025-07-21",
+      "description": "SEPA-Lastschrift Rossmann GmbH Filiale 0394 Einkauf",
+      "amount": -2722
+    },
+    {
+      "date": "2025-07-23",
+      "description": "Kartenzahlung dm-drogerie markt Filiale 1842 Girocard",
+      "amount": -4286
+    },
+    {
+      "date": "2025-07-23",
+      "description": "SEPA-Lastschrift REWE Markt GmbH Filiale 4021 Einkauf Girocard End-to-End-Ref 2026-8841",
+      "amount": -3937
+    },
+    {
+      "date": "2025-07-24",
+      "description": "Zinsgutschrift Tageskonto Quartalsabrechnung",
+      "amount": 1839
+    },
+    {
+      "date": "2025-07-24",
+      "description": "SEPA-Lastschrift DATEV eG Nuernberg Software-Service Mandant 1094",
+      "amount": -10087
+    },
+    {
+      "date": "2025-07-25",
+      "description": "Kartenzahlung EDEKA Center HafenCity Girocard kontaktlos Beleg 4491",
+      "amount": -6660
+    },
+    {
+      "date": "2025-07-25",
+      "description": "Kartenzahlung dm-drogerie markt Filiale 1842 Girocard",
+      "amount": -5827
+    },
+    {
+      "date": "2025-07-26",
+      "description": "SEPA-Lastschrift REWE Markt GmbH Filiale 4021 Einkauf Girocard End-to-End-Ref 2026-8841",
+      "amount": -10370
+    },
+    {
+      "date": "2025-07-26",
+      "description": "SEPA-Lastschrift Shell Deutschland GmbH Tankstelle 0912 Kraftstoff",
+      "amount": -6044
+    },
+    {
+      "date": "2025-07-26",
+      "description": "SEPA-Gutschrift Alster Digital GmbH Projektabschlag Q1 Vertrag 88",
+      "amount": 109637
+    },
+    {
+      "date": "2025-07-26",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 286665
+    },
+    {
+      "date": "2025-07-27",
+      "description": "SEPA-Gutschrift Alster Digital GmbH Projektabschlag Q1 Vertrag 88",
+      "amount": 150714
+    },
+    {
+      "date": "2025-07-28",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 323968
+    },
+    {
+      "date": "2025-07-28",
+      "description": "SEPA-Lastschrift REWE Markt GmbH Filiale 4021 Einkauf Girocard End-to-End-Ref 2026-8841",
+      "amount": -10241
+    },
+    {
+      "date": "2025-07-29",
+      "description": "SEPA-Lastschrift Hetzner Online GmbH Rechnung 0482910 Cloud Server",
+      "amount": -7191
+    },
+    {
+      "date": "2025-07-30",
+      "description": "SEPA-Lastschrift Shell Deutschland GmbH Tankstelle 0912 Kraftstoff",
+      "amount": -8166
+    },
+    {
+      "date": "2025-07-31",
+      "description": "SEPA-Lastschrift REWE Markt GmbH Filiale 4021 Einkauf Girocard End-to-End-Ref 2026-8841",
+      "amount": -10401
+    },
+    {
+      "date": "2025-07-31",
+      "description": "SEPA-Lastschrift Allianz Versicherungs-AG Betriebshaftpflicht Police 88120",
+      "amount": -11392
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "kind": "statement",
+  "file": "B30-de-giro-sh-06.pdf",
+  "family": "de_giro_sh",
+  "institution": "Rheinblick Volksbank eG",
+  "accountType": "checking",
+  "currency": "EUR",
+  "periodStart": "2025-09-01",
+  "periodEnd": "2025-09-30",
+  "opening": 1483951,
+  "closing": 2569860,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "German Soll/Haben (S/H) suffix sign convention",
+    "European decimal comma 1.234,56",
+    "Buchung + Wertstellung dual DD.MM.YYYY dates",
+    "2-line Verwendungszweck descriptions"
+  ],
+  "transactions": [
+    {
+      "date": "2025-09-01",
+      "description": "SEPA-Lastschrift DATEV eG Nuernberg Software-Service Mandant 1094",
+      "amount": -10944
+    },
+    {
+      "date": "2025-09-02",
+      "description": "SEPA-Lastschrift Shell Deutschland GmbH Tankstelle 0912 Kraftstoff",
+      "amount": -6721
+    },
+    {
+      "date": "2025-09-02",
+      "description": "Kartenzahlung Baeckerei Lindner OHG Kontaktlos Terminal 04",
+      "amount": -1185
+    },
+    {
+      "date": "2025-09-03",
+      "description": "SEPA-Gutschrift Stripe Payments Europe Auszahlung Abrechnung 2026",
+      "amount": 55077
+    },
+    {
+      "date": "2025-09-03",
+      "description": "SEPA-Lastschrift Hetzner Online GmbH Rechnung 0482910 Cloud Server",
+      "amount": -5664
+    },
+    {
+      "date": "2025-09-03",
+      "description": "Kartenzahlung dm-drogerie markt Filiale 1842 Girocard",
+      "amount": -4141
+    },
+    {
+      "date": "2025-09-03",
+      "description": "Kartenzahlung DB Vertrieb GmbH ICE Ticket Hamburg-Muenchen",
+      "amount": -13100
+    },
+    {
+      "date": "2025-09-03",
+      "description": "SEPA-Ueberweisung Hausverwaltung Kroeger KG Dauerauftrag Miete Bueroeinheit 3B",
+      "amount": -139589
+    },
+    {
+      "date": "2025-09-03",
+      "description": "SEPA-Lastschrift Hetzner Online GmbH Rechnung 0482910 Cloud Server",
+      "amount": -2265
+    },
+    {
+      "date": "2025-09-04",
+      "description": "SEPA-Lastschrift Stadtwerke Elbtal GmbH Abschlag Strom/Gas Vertrag 772190",
+      "amount": -22250
+    },
+    {
+      "date": "2025-09-07",
+      "description": "SEPA-Gutschrift Alster Digital GmbH Projektabschlag Q1 Vertrag 88",
+      "amount": 165206
+    },
+    {
+      "date": "2025-09-08",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 336964
+    },
+    {
+      "date": "2025-09-08",
+      "description": "SEPA-Ueberweisung Hausverwaltung Kroeger KG Dauerauftrag Miete Bueroeinheit 3B",
+      "amount": -133619
+    },
+    {
+      "date": "2025-09-08",
+      "description": "Kartenzahlung Baeckerei Lindner OHG Kontaktlos Terminal 04",
+      "amount": -1261
+    },
+    {
+      "date": "2025-09-09",
+      "description": "SEPA-Lastschrift Shell Deutschland GmbH Tankstelle 0912 Kraftstoff",
+      "amount": -6644
+    },
+    {
+      "date": "2025-09-10",
+      "description": "SEPA-Lastschrift Stadtwerke Elbtal GmbH Abschlag Strom/Gas Vertrag 772190",
+      "amount": -14218
+    },
+    {
+      "date": "2025-09-10",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 331811
+    },
+    {
+      "date": "2025-09-11",
+      "description": "SEPA-Gutschrift Alster Digital GmbH Projektabschlag Q1 Vertrag 88",
+      "amount": 298945
+    },
+    {
+      "date": "2025-09-11",
+      "description": "SEPA-Lastschrift Rossmann GmbH Filiale 0394 Einkauf",
+      "amount": -2645
+    },
+    {
+      "date": "2025-09-11",
+      "description": "Zinsgutschrift Tageskonto Quartalsabrechnung",
+      "amount": 2091
+    },
+    {
+      "date": "2025-09-11",
+      "description": "SEPA-Lastschrift Stadtwerke Elbtal GmbH Abschlag Strom/Gas Vertrag 772190",
+      "amount": -13804
+    },
+    {
+      "date": "2025-09-11",
+      "description": "SEPA-Lastschrift Deutsche Telekom AG Kundennummer 48291044 Festnetz/Mobil",
+      "amount": -5161
+    },
+    {
+      "date": "2025-09-11",
+      "description": "SEPA-Gutschrift Kanzlei Weber & Partner Honorar Rechnung RE-2026-0412",
+      "amount": 192577
+    },
+    {
+      "date": "2025-09-12",
+      "description": "SEPA-Gutschrift Stripe Payments Europe Auszahlung Abrechnung 2026",
+      "amount": 61807
+    },
+    {
+      "date": "2025-09-13",
+      "description": "SEPA-Gutschrift Stripe Payments Europe Auszahlung Abrechnung 2026",
+      "amount": 124703
+    },
+    {
+      "date": "2025-09-13",
+      "description": "Kartenzahlung dm-drogerie markt Filiale 1842 Girocard",
+      "amount": -4436
+    },
+    {
+      "date": "2025-09-13",
+      "description": "Kartenzahlung EDEKA Center HafenCity Girocard kontaktlos Beleg 4491",
+      "amount": -5693
+    },
+    {
+      "date": "2025-09-14",
+      "description": "SEPA-Gutschrift Alster Digital GmbH Projektabschlag Q1 Vertrag 88",
+      "amount": 178663
+    },
+    {
+      "date": "2025-09-14",
+      "description": "SEPA-Lastschrift Deutsche Telekom AG Kundennummer 48291044 Festnetz/Mobil",
+      "amount": -8593
+    },
+    {
+      "date": "2025-09-15",
+      "description": "Kartenzahlung DB Vertrieb GmbH ICE Ticket Hamburg-Muenchen",
+      "amount": -10491
+    },
+    {
+      "date": "2025-09-15",
+      "description": "SEPA-Lastschrift Rossmann GmbH Filiale 0394 Einkauf",
+      "amount": -3007
+    },
+    {
+      "date": "2025-09-17",
+      "description": "SEPA-Lastschrift REWE Markt GmbH Filiale 4021 Einkauf Girocard End-to-End-Ref 2026-8841",
+      "amount": -10446
+    },
+    {
+      "date": "2025-09-18",
+      "description": "SEPA-Lastschrift Shell Deutschland GmbH Tankstelle 0912 Kraftstoff",
+      "amount": -7110
+    },
+    {
+      "date": "2025-09-18",
+      "description": "Kartenzahlung dm-drogerie markt Filiale 1842 Girocard",
+      "amount": -1647
+    },
+    {
+      "date": "2025-09-19",
+      "description": "Zinsgutschrift Tageskonto Quartalsabrechnung",
+      "amount": 888
+    },
+    {
+      "date": "2025-09-20",
+      "description": "Zinsgutschrift Tageskonto Quartalsabrechnung",
+      "amount": 1012
+    },
+    {
+      "date": "2025-09-21",
+      "description": "Kartenzahlung DB Vertrieb GmbH ICE Ticket Hamburg-Muenchen",
+      "amount": -16186
+    },
+    {
+      "date": "2025-09-22",
+      "description": "Kartenzahlung dm-drogerie markt Filiale 1842 Girocard",
+      "amount": -3630
+    },
+    {
+      "date": "2025-09-23",
+      "description": "SEPA-Lastschrift DATEV eG Nuernberg Software-Service Mandant 1094",
+      "amount": -12981
+    },
+    {
+      "date": "2025-09-23",
+      "description": "Kartenzahlung dm-drogerie markt Filiale 1842 Girocard",
+      "amount": -1963
+    },
+    {
+      "date": "2025-09-25",
+      "description": "Zinsgutschrift Tageskonto Quartalsabrechnung",
+      "amount": 2249
+    },
+    {
+      "date": "2025-09-25",
+      "description": "SEPA-Lastschrift Deutsche Telekom AG Kundennummer 48291044 Festnetz/Mobil",
+      "amount": -6159
+    },
+    {
+      "date": "2025-09-25",
+      "description": "SEPA-Lastschrift REWE Markt GmbH Filiale 4021 Einkauf Girocard End-to-End-Ref 2026-8841",
+      "amount": -7824
+    },
+    {
+      "date": "2025-09-25",
+      "description": "Zinsgutschrift Tageskonto Quartalsabrechnung",
+      "amount": 2188
+    },
+    {
+      "date": "2025-09-26",
+      "description": "SEPA-Lastschrift REWE Markt GmbH Filiale 4021 Einkauf Girocard End-to-End-Ref 2026-8841",
+      "amount": -9354
+    },
+    {
+      "date": "2025-09-26",
+      "description": "SEPA-Lastschrift Hetzner Online GmbH Rechnung 0482910 Cloud Server",
+      "amount": -8355
+    },
+    {
+      "date": "2025-09-26",
+      "description": "Kartenzahlung Baeckerei Lindner OHG Kontaktlos Terminal 04",
+      "amount": -1753
+    },
+    {
+      "date": "2025-09-29",
+      "description": "Kartenzahlung Baeckerei Lindner OHG Kontaktlos Terminal 04",
+      "amount": -902
+    },
+    {
+      "date": "2025-09-29",
+      "description": "SEPA-Ueberweisung Hausverwaltung Kroeger KG Dauerauftrag Miete Bueroeinheit 3B",
+      "amount": -138383
+    },
+    {
+      "date": "2025-09-29",
+      "description": "Kartenzahlung dm-drogerie markt Filiale 1842 Girocard",
+      "amount": -3671
+    },
+    {
+      "date": "2025-09-30",
+      "description": "SEPA-Lastschrift Shell Deutschland GmbH Tankstelle 0912 Kraftstoff",
+      "amount": -5920
+    },
+    {
+      "date": "2025-09-30",
+      "description": "Zinsgutschrift Tageskonto Quartalsabrechnung",
+      "amount": 1020
+    },
+    {
+      "date": "2025-09-30",
+      "description": "SEPA-Lastschrift Deutsche Telekom AG Kundennummer 48291044 Festnetz/Mobil",
+      "amount": -6884
+    },
+    {
+      "date": "2025-09-30",
+      "description": "SEPA-Lastschrift Allianz Versicherungs-AG Betriebshaftpflicht Police 88120",
+      "amount": -10693
+    }
+  ]
+}

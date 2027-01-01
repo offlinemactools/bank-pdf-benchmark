@@ -1,0 +1,237 @@
+{
+  "kind": "statement",
+  "file": "B39-fr-releve-eur-01.pdf",
+  "family": "fr_releve_eur",
+  "institution": "Banque des Cedres",
+  "accountType": "checking",
+  "currency": "EUR",
+  "periodStart": "2025-08-01",
+  "periodEnd": "2025-08-31",
+  "opening": 1338146,
+  "closing": 2959403,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 2,
+  "edgeCases": [
+    "French space thousands separator + decimal comma (1 234,56)",
+    "unsigned Debit / Credit columns",
+    "DD/MM/YYYY European dates"
+  ],
+  "transactions": [
+    {
+      "date": "2025-08-01",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -8029
+    },
+    {
+      "date": "2025-08-01",
+      "description": "PRELEVEMENT SEPA ORANGE PRO FIBRE BUREAU REF 8821",
+      "amount": -7684
+    },
+    {
+      "date": "2025-08-02",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 122757
+    },
+    {
+      "date": "2025-08-03",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -7948
+    },
+    {
+      "date": "2025-08-05",
+      "description": "CARTE X4921 SNCF CONNECT PARIS BILLET TGV 88412",
+      "amount": -4612
+    },
+    {
+      "date": "2025-08-05",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -1098
+    },
+    {
+      "date": "2025-08-05",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -8181
+    },
+    {
+      "date": "2025-08-06",
+      "description": "CARTE X4921 SNCF CONNECT PARIS BILLET TGV 88412",
+      "amount": -13750
+    },
+    {
+      "date": "2025-08-06",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -946
+    },
+    {
+      "date": "2025-08-06",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 196768
+    },
+    {
+      "date": "2025-08-06",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -807
+    },
+    {
+      "date": "2025-08-07",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -20855
+    },
+    {
+      "date": "2025-08-08",
+      "description": "VIREMENT SEPA ATELIER RHONE SAS FACTURE F-2026-088",
+      "amount": 294730
+    },
+    {
+      "date": "2025-08-09",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -11975
+    },
+    {
+      "date": "2025-08-09",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -22018
+    },
+    {
+      "date": "2025-08-12",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -8513
+    },
+    {
+      "date": "2025-08-12",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 224249
+    },
+    {
+      "date": "2025-08-13",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -9459
+    },
+    {
+      "date": "2025-08-13",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -1953
+    },
+    {
+      "date": "2025-08-13",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -2866
+    },
+    {
+      "date": "2025-08-14",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -10688
+    },
+    {
+      "date": "2025-08-14",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 178573
+    },
+    {
+      "date": "2025-08-15",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -2898
+    },
+    {
+      "date": "2025-08-16",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 221504
+    },
+    {
+      "date": "2025-08-17",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -1663
+    },
+    {
+      "date": "2025-08-18",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -15407
+    },
+    {
+      "date": "2025-08-18",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -131170
+    },
+    {
+      "date": "2025-08-18",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -18393
+    },
+    {
+      "date": "2025-08-19",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -16635
+    },
+    {
+      "date": "2025-08-19",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -784
+    },
+    {
+      "date": "2025-08-19",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 166233
+    },
+    {
+      "date": "2025-08-19",
+      "description": "PRELEVEMENT SEPA ORANGE PRO FIBRE BUREAU REF 8821",
+      "amount": -7224
+    },
+    {
+      "date": "2025-08-20",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 195526
+    },
+    {
+      "date": "2025-08-21",
+      "description": "PRELEVEMENT SEPA ORANGE PRO FIBRE BUREAU REF 8821",
+      "amount": -7447
+    },
+    {
+      "date": "2025-08-21",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -7510
+    },
+    {
+      "date": "2025-08-22",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 90203
+    },
+    {
+      "date": "2025-08-23",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -3316
+    },
+    {
+      "date": "2025-08-25",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 208025
+    },
+    {
+      "date": "2025-08-25",
+      "description": "CARTE X4921 SNCF CONNECT PARIS BILLET TGV 88412",
+      "amount": -6333
+    },
+    {
+      "date": "2025-08-26",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -15278
+    },
+    {
+      "date": "2025-08-27",
+      "description": "PRELEVEMENT SEPA ORANGE PRO FIBRE BUREAU REF 8821",
+      "amount": -6958
+    },
+    {
+      "date": "2025-08-29",
+      "description": "CARTE X4921 FNAC DIRECT MATERIEL INFORMATIQUE",
+      "amount": -13881
+    },
+    {
+      "date": "2025-08-30",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 118968
+    }
+  ]
+}

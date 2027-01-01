@@ -1,0 +1,304 @@
+{
+  "kind": "statement",
+  "file": "B34-uk-current-gbp-02.pdf",
+  "family": "uk_current_gbp",
+  "institution": "Severn Street Bank",
+  "accountType": "checking",
+  "currency": "GBP",
+  "periodStart": "2025-06-01",
+  "periodEnd": "2025-06-30",
+  "opening": 1110564,
+  "closing": 2837115,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "UK DD MMM YYYY dates & GBP currency",
+    "unsigned Paid Out / Paid In columns",
+    "BALANCE BROUGHT FORWARD / CARRIED FORWARD non-transaction trap rows"
+  ],
+  "transactions": [
+    {
+      "date": "2025-06-01",
+      "description": "CARD PAYMENT SCREWFIX DIRECT SUPPLIES ORDER 4412",
+      "amount": -11782,
+      "balance": 1098782
+    },
+    {
+      "date": "2025-06-01",
+      "description": "BACS CREDIT STRIPE PAYMENTS UK MERCHANT PAYOUT",
+      "amount": 140005,
+      "balance": 1238787
+    },
+    {
+      "date": "2025-06-01",
+      "description": "CARD PAYMENT SCREWFIX DIRECT SUPPLIES ORDER 4412",
+      "amount": -14541,
+      "balance": 1224246
+    },
+    {
+      "date": "2025-06-01",
+      "description": "CARD PAYMENT SAINSBURYS S/MKTS DEBIT CARD 7712",
+      "amount": -8396,
+      "balance": 1215850
+    },
+    {
+      "date": "2025-06-02",
+      "description": "BACS CREDIT STRIPE PAYMENTS UK MERCHANT PAYOUT",
+      "amount": 55774,
+      "balance": 1271624
+    },
+    {
+      "date": "2025-06-03",
+      "description": "FASTER PAYMENT COTSWOLD MEDIA LTD INVOICE INV-2026-109",
+      "amount": 338569,
+      "balance": 1610193
+    },
+    {
+      "date": "2025-06-04",
+      "description": "FASTER PAYMENT THAMES OFFICE LETTINGS MONTHLY RENT UNIT 4",
+      "amount": -125382,
+      "balance": 1484811
+    },
+    {
+      "date": "2025-06-05",
+      "description": "BACS CREDIT STRIPE PAYMENTS UK MERCHANT PAYOUT",
+      "amount": 143040,
+      "balance": 1627851
+    },
+    {
+      "date": "2025-06-05",
+      "description": "FASTER PAYMENT SEVERN CONSULTING RETAINER FEE",
+      "amount": 246888,
+      "balance": 1874739
+    },
+    {
+      "date": "2025-06-05",
+      "description": "FASTER PAYMENT THAMES OFFICE LETTINGS MONTHLY RENT UNIT 4",
+      "amount": -132283,
+      "balance": 1742456
+    },
+    {
+      "date": "2025-06-06",
+      "description": "CARD PAYMENT TESCO STORES 2941 CONTACTLESS DEBIT",
+      "amount": -6940,
+      "balance": 1735516
+    },
+    {
+      "date": "2025-06-06",
+      "description": "DIRECT DEBIT BT GROUP PLC BROADBAND LINE 0207",
+      "amount": -8717,
+      "balance": 1726799
+    },
+    {
+      "date": "2025-06-07",
+      "description": "DIRECT DEBIT XERO UK LIMITED ACCOUNTING SUBSCRIPTION",
+      "amount": -3035,
+      "balance": 1723764
+    },
+    {
+      "date": "2025-06-09",
+      "description": "FASTER PAYMENT THAMES OFFICE LETTINGS MONTHLY RENT UNIT 4",
+      "amount": -161714,
+      "balance": 1562050
+    },
+    {
+      "date": "2025-06-09",
+      "description": "CARD PAYMENT PRET A MANGER CONTACTLESS",
+      "amount": -1384,
+      "balance": 1560666
+    },
+    {
+      "date": "2025-06-10",
+      "description": "FASTER PAYMENT COTSWOLD MEDIA LTD INVOICE INV-2026-109",
+      "amount": 302294,
+      "balance": 1862960
+    },
+    {
+      "date": "2025-06-10",
+      "description": "CARD PAYMENT TESCO STORES 2941 CONTACTLESS DEBIT",
+      "amount": -6079,
+      "balance": 1856881
+    },
+    {
+      "date": "2025-06-10",
+      "description": "CARD PAYMENT PRET A MANGER CONTACTLESS",
+      "amount": -931,
+      "balance": 1855950
+    },
+    {
+      "date": "2025-06-10",
+      "description": "DIRECT DEBIT XERO UK LIMITED ACCOUNTING SUBSCRIPTION",
+      "amount": -3379,
+      "balance": 1852571
+    },
+    {
+      "date": "2025-06-10",
+      "description": "DIRECT DEBIT HMRC PAYE/NIC EMPLOYER REF 120/AB49",
+      "amount": -118169,
+      "balance": 1734402
+    },
+    {
+      "date": "2025-06-12",
+      "description": "DIRECT DEBIT XERO UK LIMITED ACCOUNTING SUBSCRIPTION",
+      "amount": -4554,
+      "balance": 1729848
+    },
+    {
+      "date": "2025-06-12",
+      "description": "CARD PAYMENT TRAINLINE LONDON RAIL TICKET REF 9912",
+      "amount": -12085,
+      "balance": 1717763
+    },
+    {
+      "date": "2025-06-14",
+      "description": "FASTER PAYMENT SEVERN CONSULTING RETAINER FEE",
+      "amount": 244188,
+      "balance": 1961951
+    },
+    {
+      "date": "2025-06-15",
+      "description": "FASTER PAYMENT THAMES OFFICE LETTINGS MONTHLY RENT UNIT 4",
+      "amount": -180859,
+      "balance": 1781092
+    },
+    {
+      "date": "2025-06-16",
+      "description": "DIRECT DEBIT BRITISH GAS BUSINESS REF BG-8849201",
+      "amount": -10403,
+      "balance": 1770689
+    },
+    {
+      "date": "2025-06-17",
+      "description": "DIRECT DEBIT HMRC PAYE/NIC EMPLOYER REF 120/AB49",
+      "amount": -101204,
+      "balance": 1669485
+    },
+    {
+      "date": "2025-06-17",
+      "description": "FASTER PAYMENT SEVERN CONSULTING RETAINER FEE",
+      "amount": 145312,
+      "balance": 1814797
+    },
+    {
+      "date": "2025-06-18",
+      "description": "DIRECT DEBIT HMRC PAYE/NIC EMPLOYER REF 120/AB49",
+      "amount": -117706,
+      "balance": 1697091
+    },
+    {
+      "date": "2025-06-18",
+      "description": "CARD PAYMENT SAINSBURYS S/MKTS DEBIT CARD 7712",
+      "amount": -7690,
+      "balance": 1689401
+    },
+    {
+      "date": "2025-06-18",
+      "description": "FASTER PAYMENT COTSWOLD MEDIA LTD INVOICE INV-2026-109",
+      "amount": 313708,
+      "balance": 2003109
+    },
+    {
+      "date": "2025-06-18",
+      "description": "FASTER PAYMENT SEVERN CONSULTING RETAINER FEE",
+      "amount": 253891,
+      "balance": 2257000
+    },
+    {
+      "date": "2025-06-19",
+      "description": "DIRECT DEBIT XERO UK LIMITED ACCOUNTING SUBSCRIPTION",
+      "amount": -3729,
+      "balance": 2253271
+    },
+    {
+      "date": "2025-06-19",
+      "description": "CARD PAYMENT PRET A MANGER CONTACTLESS",
+      "amount": -1514,
+      "balance": 2251757
+    },
+    {
+      "date": "2025-06-20",
+      "description": "FASTER PAYMENT COTSWOLD MEDIA LTD INVOICE INV-2026-109",
+      "amount": 210967,
+      "balance": 2462724
+    },
+    {
+      "date": "2025-06-20",
+      "description": "CARD PAYMENT SAINSBURYS S/MKTS DEBIT CARD 7712",
+      "amount": -3154,
+      "balance": 2459570
+    },
+    {
+      "date": "2025-06-20",
+      "description": "CARD PAYMENT TRAINLINE LONDON RAIL TICKET REF 9912",
+      "amount": -7794,
+      "balance": 2451776
+    },
+    {
+      "date": "2025-06-20",
+      "description": "FASTER PAYMENT SEVERN CONSULTING RETAINER FEE",
+      "amount": 161819,
+      "balance": 2613595
+    },
+    {
+      "date": "2025-06-20",
+      "description": "BACS CREDIT STRIPE PAYMENTS UK MERCHANT PAYOUT",
+      "amount": 163051,
+      "balance": 2776646
+    },
+    {
+      "date": "2025-06-21",
+      "description": "CARD PAYMENT SCREWFIX DIRECT SUPPLIES ORDER 4412",
+      "amount": -6339,
+      "balance": 2770307
+    },
+    {
+      "date": "2025-06-21",
+      "description": "DIRECT DEBIT HMRC PAYE/NIC EMPLOYER REF 120/AB49",
+      "amount": -71025,
+      "balance": 2699282
+    },
+    {
+      "date": "2025-06-21",
+      "description": "FASTER PAYMENT THAMES OFFICE LETTINGS MONTHLY RENT UNIT 4",
+      "amount": -181131,
+      "balance": 2518151
+    },
+    {
+      "date": "2025-06-21",
+      "description": "CARD PAYMENT TRAINLINE LONDON RAIL TICKET REF 9912",
+      "amount": -10648,
+      "balance": 2507503
+    },
+    {
+      "date": "2025-06-21",
+      "description": "CARD PAYMENT TRAINLINE LONDON RAIL TICKET REF 9912",
+      "amount": -2607,
+      "balance": 2504896
+    },
+    {
+      "date": "2025-06-24",
+      "description": "BACS CREDIT STRIPE PAYMENTS UK MERCHANT PAYOUT",
+      "amount": 150500,
+      "balance": 2655396
+    },
+    {
+      "date": "2025-06-26",
+      "description": "CARD PAYMENT SAINSBURYS S/MKTS DEBIT CARD 7712",
+      "amount": -4344,
+      "balance": 2651052
+    },
+    {
+      "date": "2025-06-29",
+      "description": "DIRECT DEBIT XERO UK LIMITED ACCOUNTING SUBSCRIPTION",
+      "amount": -4685,
+      "balance": 2646367
+    },
+    {
+      "date": "2025-06-30",
+      "description": "FASTER PAYMENT SEVERN CONSULTING RETAINER FEE",
+      "amount": 190748,
+      "balance": 2837115
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "kind": "statement",
+  "file": "B18-us-credit-card-08.pdf",
+  "family": "us_credit_card",
+  "institution": "Bayview Corporate Card",
+  "accountType": "credit_card",
+  "currency": "USD",
+  "periodStart": "2025-10-05",
+  "periodEnd": "2025-11-03",
+  "opening": 118202,
+  "closing": 1625506,
+  "balanceDirection": -1,
+  "scanned": false,
+  "pages": 2,
+  "edgeCases": [
+    "credit card liability sign convention (charges positive on PDF, payments negative)",
+    "dual date columns (Trans Date + Post Date without year)",
+    "split Payments vs Purchases sections"
+  ],
+  "transactions": [
+    {
+      "date": "2025-10-05",
+      "description": "GITHUB INC HTTPSGITHUB.C CA MONTHLY SUBSCRIPTION",
+      "amount": -8189
+    },
+    {
+      "date": "2025-10-05",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -120289
+    },
+    {
+      "date": "2025-10-05",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -1979
+    },
+    {
+      "date": "2025-10-06",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -16209
+    },
+    {
+      "date": "2025-10-07",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -12927
+    },
+    {
+      "date": "2025-10-08",
+      "description": "DELTA AIR LINES CREDIT",
+      "amount": 16040
+    },
+    {
+      "date": "2025-10-08",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -12716
+    },
+    {
+      "date": "2025-10-08",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -8534
+    },
+    {
+      "date": "2025-10-09",
+      "description": "HOME DEPOT #4702 AUSTIN TX DEBIT PURCHASE",
+      "amount": -6857
+    },
+    {
+      "date": "2025-10-09",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -102258
+    },
+    {
+      "date": "2025-10-09",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -8320
+    },
+    {
+      "date": "2025-10-10",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -18828
+    },
+    {
+      "date": "2025-10-11",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -2022
+    },
+    {
+      "date": "2025-10-11",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -23854
+    },
+    {
+      "date": "2025-10-12",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -14638
+    },
+    {
+      "date": "2025-10-15",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -14961
+    },
+    {
+      "date": "2025-10-15",
+      "description": "VERIZON WIRELESS BILL PAY ACH AUTO DEBIT",
+      "amount": -8634
+    },
+    {
+      "date": "2025-10-16",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -1626
+    },
+    {
+      "date": "2025-10-17",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -26573
+    },
+    {
+      "date": "2025-10-18",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -96623
+    },
+    {
+      "date": "2025-10-18",
+      "description": "GITHUB INC HTTPSGITHUB.C CA MONTHLY SUBSCRIPTION",
+      "amount": -5048
+    },
+    {
+      "date": "2025-10-18",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -6004
+    },
+    {
+      "date": "2025-10-18",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -7262
+    },
+    {
+      "date": "2025-10-19",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -10349
+    },
+    {
+      "date": "2025-10-19",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO CARD PURCHASE",
+      "amount": -2616
+    },
+    {
+      "date": "2025-10-20",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -94787
+    },
+    {
+      "date": "2025-10-21",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -19328
+    },
+    {
+      "date": "2025-10-21",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -6616
+    },
+    {
+      "date": "2025-10-22",
+      "description": "AMAZON MKTPL REFUND WA MERCHANT CREDIT",
+      "amount": 3405
+    },
+    {
+      "date": "2025-10-24",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -185954
+    },
+    {
+      "date": "2025-10-25",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -6174
+    },
+    {
+      "date": "2025-10-25",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -16604
+    },
+    {
+      "date": "2025-10-25",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -2491
+    },
+    {
+      "date": "2025-10-25",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -200523
+    },
+    {
+      "date": "2025-10-25",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -28121
+    },
+    {
+      "date": "2025-10-25",
+      "description": "DELTA AIR LINES CREDIT",
+      "amount": 7675
+    },
+    {
+      "date": "2025-10-27",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -4539
+    },
+    {
+      "date": "2025-10-27",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -7427
+    },
+    {
+      "date": "2025-10-27",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -205895
+    },
+    {
+      "date": "2025-10-29",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -13139
+    },
+    {
+      "date": "2025-10-29",
+      "description": "GUSTO PAYROLL TAX DEBIT ACH DEBIT REF 991827",
+      "amount": -160598
+    },
+    {
+      "date": "2025-10-30",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -2582
+    },
+    {
+      "date": "2025-10-30",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -22830
+    },
+    {
+      "date": "2025-10-31",
+      "description": "DELTA AIR LINES CREDIT",
+      "amount": 18139
+    },
+    {
+      "date": "2025-10-31",
+      "description": "GITHUB INC HTTPSGITHUB.C CA MONTHLY SUBSCRIPTION",
+      "amount": -6808
+    },
+    {
+      "date": "2025-11-01",
+      "description": "SHELL OIL 57442109800",
+      "amount": -4597
+    },
+    {
+      "date": "2025-11-03",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -1712
+    },
+    {
+      "date": "2025-11-03",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -9983
+    },
+    {
+      "date": "2025-11-03",
+      "description": "VERIZON WIRELESS BILL PAY ACH AUTO DEBIT",
+      "amount": -14539
+    }
+  ]
+}

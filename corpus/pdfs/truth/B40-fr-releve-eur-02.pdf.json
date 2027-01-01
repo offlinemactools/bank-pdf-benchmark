@@ -1,0 +1,227 @@
+{
+  "kind": "statement",
+  "file": "B40-fr-releve-eur-02.pdf",
+  "family": "fr_releve_eur",
+  "institution": "Credit Maritime Atlantique",
+  "accountType": "checking",
+  "currency": "EUR",
+  "periodStart": "2025-09-01",
+  "periodEnd": "2025-09-30",
+  "opening": 364628,
+  "closing": 1207847,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 2,
+  "edgeCases": [
+    "French space thousands separator + decimal comma (1 234,56)",
+    "unsigned Debit / Credit columns",
+    "DD/MM/YYYY European dates"
+  ],
+  "transactions": [
+    {
+      "date": "2025-09-01",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -8791
+    },
+    {
+      "date": "2025-09-02",
+      "description": "CARTE X4921 SNCF CONNECT PARIS BILLET TGV 88412",
+      "amount": -6861
+    },
+    {
+      "date": "2025-09-02",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 113583
+    },
+    {
+      "date": "2025-09-03",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -4914
+    },
+    {
+      "date": "2025-09-03",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -168167
+    },
+    {
+      "date": "2025-09-04",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -9804
+    },
+    {
+      "date": "2025-09-04",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -143389
+    },
+    {
+      "date": "2025-09-05",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -9831
+    },
+    {
+      "date": "2025-09-05",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -12585
+    },
+    {
+      "date": "2025-09-05",
+      "description": "VIREMENT SEPA ATELIER RHONE SAS FACTURE F-2026-088",
+      "amount": 337083
+    },
+    {
+      "date": "2025-09-06",
+      "description": "VIREMENT SEPA ATELIER RHONE SAS FACTURE F-2026-088",
+      "amount": 291003
+    },
+    {
+      "date": "2025-09-06",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -3714
+    },
+    {
+      "date": "2025-09-08",
+      "description": "CARTE X4921 SNCF CONNECT PARIS BILLET TGV 88412",
+      "amount": -10400
+    },
+    {
+      "date": "2025-09-09",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -11200
+    },
+    {
+      "date": "2025-09-09",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -119529
+    },
+    {
+      "date": "2025-09-11",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -7197
+    },
+    {
+      "date": "2025-09-12",
+      "description": "VIREMENT SEPA ATELIER RHONE SAS FACTURE F-2026-088",
+      "amount": 252390
+    },
+    {
+      "date": "2025-09-13",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -173565
+    },
+    {
+      "date": "2025-09-13",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -4295
+    },
+    {
+      "date": "2025-09-14",
+      "description": "CARTE X4921 SNCF CONNECT PARIS BILLET TGV 88412",
+      "amount": -5510
+    },
+    {
+      "date": "2025-09-15",
+      "description": "PRELEVEMENT SEPA ORANGE PRO FIBRE BUREAU REF 8821",
+      "amount": -5586
+    },
+    {
+      "date": "2025-09-15",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -151512
+    },
+    {
+      "date": "2025-09-16",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -1503
+    },
+    {
+      "date": "2025-09-16",
+      "description": "VIREMENT SEPA ATELIER RHONE SAS FACTURE F-2026-088",
+      "amount": 342481
+    },
+    {
+      "date": "2025-09-16",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -126005
+    },
+    {
+      "date": "2025-09-17",
+      "description": "CARTE X4921 CARREFOUR MARKET LYON PAIEMENT SANS CONTACT",
+      "amount": -5558
+    },
+    {
+      "date": "2025-09-17",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -9295
+    },
+    {
+      "date": "2025-09-18",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -4479
+    },
+    {
+      "date": "2025-09-19",
+      "description": "VIREMENT SEPA CABINET MOREAU ACOMPTE MISSION",
+      "amount": 147605
+    },
+    {
+      "date": "2025-09-19",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -144748
+    },
+    {
+      "date": "2025-09-20",
+      "description": "VIREMENT SEPA ATELIER RHONE SAS FACTURE F-2026-088",
+      "amount": 208907
+    },
+    {
+      "date": "2025-09-20",
+      "description": "VIREMENT SEPA ATELIER RHONE SAS FACTURE F-2026-088",
+      "amount": 245835
+    },
+    {
+      "date": "2025-09-21",
+      "description": "VIREMENT SEPA SCI BELLECOUR LOYER BUREAU MENSUEL",
+      "amount": -146971
+    },
+    {
+      "date": "2025-09-22",
+      "description": "PRELEVEMENT SEPA ORANGE PRO FIBRE BUREAU REF 8821",
+      "amount": -5804
+    },
+    {
+      "date": "2025-09-22",
+      "description": "PRELEVEMENT SEPA OVH SAS ROUBAIX SERVEUR DEDIE FACT 41",
+      "amount": -5710
+    },
+    {
+      "date": "2025-09-23",
+      "description": "CARTE X4921 BOULANGERIE DU PONT PAIEMENT CARTE",
+      "amount": -1840
+    },
+    {
+      "date": "2025-09-25",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -17804
+    },
+    {
+      "date": "2025-09-28",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 138281
+    },
+    {
+      "date": "2025-09-29",
+      "description": "VIREMENT SEPA STRIPE TECHNOLOGY VERSEMENT MARCHAND",
+      "amount": 120981
+    },
+    {
+      "date": "2025-09-29",
+      "description": "PRELEVEMENT SEPA EDF ENTREPRISES CONTRAT 402918442",
+      "amount": -14463
+    },
+    {
+      "date": "2025-09-30",
+      "description": "CARTE X4921 SNCF CONNECT PARIS BILLET TGV 88412",
+      "amount": -13900
+    }
+  ]
+}

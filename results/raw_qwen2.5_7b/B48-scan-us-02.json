@@ -1,0 +1,27 @@
+{
+  "model": "qwen2.5:7b",
+  "file": "B48-scan-us-02.pdf",
+  "elapsed_sec": 0.0,
+  "error": "empty_text_layer_scan",
+  "json_valid": true,
+  "extracted_count": 0,
+  "score": {
+    "file": "B48-scan-us-02.pdf",
+    "family": "scanned_150dpi",
+    "scanned": true,
+    "truth_rows": 41,
+    "extracted_rows": 0,
+    "exact_date_amt": 0,
+    "sign_inverted": 0,
+    "dropped_rows": 41,
+    "phantom_rows": 0,
+    "reconciles_exact": false,
+    "sum_reconciles": false,
+    "silent_corruption": false,
+    "balance_diff_cents": -1985934,
+    "json_valid": true,
+    "elapsed_sec": 0.0,
+    "error": "empty_text_layer_scan"
+  },
+  "raw_response": ""
+}

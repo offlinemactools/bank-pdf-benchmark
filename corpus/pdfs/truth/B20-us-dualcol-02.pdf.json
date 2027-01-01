@@ -1,0 +1,363 @@
+{
+  "kind": "statement",
+  "file": "B20-us-dualcol-02.pdf",
+  "family": "us_dual_col",
+  "institution": "Clearwater Trust",
+  "accountType": "checking",
+  "currency": "USD",
+  "periodStart": "2025-03-01",
+  "periodEnd": "2025-03-31",
+  "opening": 2710116,
+  "closing": 4150149,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "unsigned dual columns (Withdrawals vs Deposits)",
+    "wrapped 2-line descriptions"
+  ],
+  "transactions": [
+    {
+      "date": "2025-03-01",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -1542,
+      "balance": 2708574
+    },
+    {
+      "date": "2025-03-02",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -94247,
+      "balance": 2614327
+    },
+    {
+      "date": "2025-03-04",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 1595,
+      "balance": 2615922
+    },
+    {
+      "date": "2025-03-04",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -4760,
+      "balance": 2611162
+    },
+    {
+      "date": "2025-03-05",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -20470,
+      "balance": 2590692
+    },
+    {
+      "date": "2025-03-05",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -15405,
+      "balance": 2575287
+    },
+    {
+      "date": "2025-03-07",
+      "description": "DIRECT DEPOSIT PAYROLL NORTHWIND SYSTEMS INC",
+      "amount": 398388,
+      "balance": 2973675
+    },
+    {
+      "date": "2025-03-07",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -21820,
+      "balance": 2951855
+    },
+    {
+      "date": "2025-03-07",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 342009,
+      "balance": 3293864
+    },
+    {
+      "date": "2025-03-08",
+      "description": "ACH CREDIT STRIPE PAYOUT SETTLEMENT BATCH 2026",
+      "amount": 134742,
+      "balance": 3428606
+    },
+    {
+      "date": "2025-03-08",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -169773,
+      "balance": 3258833
+    },
+    {
+      "date": "2025-03-08",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -5914,
+      "balance": 3252919
+    },
+    {
+      "date": "2025-03-09",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA CARD PURCHASE 4821",
+      "amount": -12880,
+      "balance": 3240039
+    },
+    {
+      "date": "2025-03-09",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -9624,
+      "balance": 3230415
+    },
+    {
+      "date": "2025-03-09",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 44438,
+      "balance": 3274853
+    },
+    {
+      "date": "2025-03-10",
+      "description": "GITHUB INC HTTPSGITHUB.C CA MONTHLY SUBSCRIPTION",
+      "amount": -7970,
+      "balance": 3266883
+    },
+    {
+      "date": "2025-03-10",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 1075,
+      "balance": 3267958
+    },
+    {
+      "date": "2025-03-11",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -4106,
+      "balance": 3263852
+    },
+    {
+      "date": "2025-03-11",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA RECURRING CARD PMT",
+      "amount": -8691,
+      "balance": 3255161
+    },
+    {
+      "date": "2025-03-12",
+      "description": "WIRE TRANSFER CLIENT RETAINER",
+      "amount": 353124,
+      "balance": 3608285
+    },
+    {
+      "date": "2025-03-12",
+      "description": "GITHUB INC HTTPSGITHUB.C CA",
+      "amount": -8196,
+      "balance": 3600089
+    },
+    {
+      "date": "2025-03-12",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA DEBIT CARD PURCHASE",
+      "amount": -22475,
+      "balance": 3577614
+    },
+    {
+      "date": "2025-03-13",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -4099,
+      "balance": 3573515
+    },
+    {
+      "date": "2025-03-15",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 353190,
+      "balance": 3926705
+    },
+    {
+      "date": "2025-03-16",
+      "description": "FEDEX OFFICE PRINT #2201 CARD PURCHASE",
+      "amount": -6193,
+      "balance": 3920512
+    },
+    {
+      "date": "2025-03-17",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 1562,
+      "balance": 3922074
+    },
+    {
+      "date": "2025-03-17",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -10111,
+      "balance": 3911963
+    },
+    {
+      "date": "2025-03-18",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -3819,
+      "balance": 3908144
+    },
+    {
+      "date": "2025-03-19",
+      "description": "NORTHWEST FIBER INTERNET",
+      "amount": -7344,
+      "balance": 3900800
+    },
+    {
+      "date": "2025-03-19",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -2055,
+      "balance": 3898745
+    },
+    {
+      "date": "2025-03-20",
+      "description": "WIRE TRANSFER CLIENT RETAINER BRIGHTLINE ANALYTICS LLC",
+      "amount": 152616,
+      "balance": 4051361
+    },
+    {
+      "date": "2025-03-21",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -3547,
+      "balance": 4047814
+    },
+    {
+      "date": "2025-03-21",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -9965,
+      "balance": 4037849
+    },
+    {
+      "date": "2025-03-22",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -6663,
+      "balance": 4031186
+    },
+    {
+      "date": "2025-03-22",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -45476,
+      "balance": 3985710
+    },
+    {
+      "date": "2025-03-23",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -19024,
+      "balance": 3966686
+    },
+    {
+      "date": "2025-03-24",
+      "description": "STAPLES 00345 OFFICE SUPPLIES POS PURCHASE",
+      "amount": -4662,
+      "balance": 3962024
+    },
+    {
+      "date": "2025-03-24",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 80184,
+      "balance": 4042208
+    },
+    {
+      "date": "2025-03-24",
+      "description": "GUSTO PAYROLL TAX DEBIT",
+      "amount": -141023,
+      "balance": 3901185
+    },
+    {
+      "date": "2025-03-25",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -20795,
+      "balance": 3880390
+    },
+    {
+      "date": "2025-03-25",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -28074,
+      "balance": 3852316
+    },
+    {
+      "date": "2025-03-25",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -8451,
+      "balance": 3843865
+    },
+    {
+      "date": "2025-03-26",
+      "description": "WIRE TRANSFER CLIENT RETAINER BRIGHTLINE ANALYTICS LLC",
+      "amount": 328150,
+      "balance": 4172015
+    },
+    {
+      "date": "2025-03-26",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -23044,
+      "balance": 4148971
+    },
+    {
+      "date": "2025-03-26",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 2149,
+      "balance": 4151120
+    },
+    {
+      "date": "2025-03-26",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -21145,
+      "balance": 4129975
+    },
+    {
+      "date": "2025-03-27",
+      "description": "MOBILE CHECK DEPOSIT #1042",
+      "amount": 113199,
+      "balance": 4243174
+    },
+    {
+      "date": "2025-03-27",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -6258,
+      "balance": 4236916
+    },
+    {
+      "date": "2025-03-27",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 81252,
+      "balance": 4318168
+    },
+    {
+      "date": "2025-03-28",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -2584,
+      "balance": 4315584
+    },
+    {
+      "date": "2025-03-29",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -242380,
+      "balance": 4073204
+    },
+    {
+      "date": "2025-03-29",
+      "description": "DIRECT DEPOSIT PAYROLL NORTHWIND SYSTEMS INC",
+      "amount": 329796,
+      "balance": 4403000
+    },
+    {
+      "date": "2025-03-30",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA",
+      "amount": -9989,
+      "balance": 4393011
+    },
+    {
+      "date": "2025-03-30",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -2910,
+      "balance": 4390101
+    },
+    {
+      "date": "2025-03-30",
+      "description": "DELTA AIR LINES ATLANTA GA TICKET 0062394810294",
+      "amount": -32314,
+      "balance": 4357787
+    },
+    {
+      "date": "2025-03-31",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -202987,
+      "balance": 4154800
+    },
+    {
+      "date": "2025-03-31",
+      "description": "LINEAR ORBIT INC SAN FRANCISCO",
+      "amount": -4651,
+      "balance": 4150149
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "kind": "statement",
+  "file": "B07-us-checking-07.pdf",
+  "family": "us_checking",
+  "institution": "Alder Creek Bank",
+  "accountType": "checking",
+  "currency": "USD",
+  "periodStart": "2025-07-01",
+  "periodEnd": "2025-07-31",
+  "opening": 1593837,
+  "closing": 3459818,
+  "balanceDirection": 1,
+  "scanned": false,
+  "pages": 3,
+  "edgeCases": [
+    "wrapped 2-line descriptions"
+  ],
+  "transactions": [
+    {
+      "date": "2025-07-01",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -2035,
+      "balance": 1591802
+    },
+    {
+      "date": "2025-07-01",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -2362,
+      "balance": 1589440
+    },
+    {
+      "date": "2025-07-01",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 293914,
+      "balance": 1883354
+    },
+    {
+      "date": "2025-07-01",
+      "description": "NORTHWEST FIBER INTERNET RECURRING ACH PMT",
+      "amount": -8943,
+      "balance": 1874411
+    },
+    {
+      "date": "2025-07-02",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 397610,
+      "balance": 2272021
+    },
+    {
+      "date": "2025-07-02",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 335705,
+      "balance": 2607726
+    },
+    {
+      "date": "2025-07-04",
+      "description": "AWS CLOUD SERVICES US-WEST-2 ACH DEBIT WEB ID 1940281",
+      "amount": -9491,
+      "balance": 2598235
+    },
+    {
+      "date": "2025-07-04",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -48758,
+      "balance": 2549477
+    },
+    {
+      "date": "2025-07-05",
+      "description": "BLUE HERON ROASTERS CAFE",
+      "amount": -1234,
+      "balance": 2548243
+    },
+    {
+      "date": "2025-07-06",
+      "description": "WIRE TRANSFER CLIENT RETAINER BRIGHTLINE ANALYTICS LLC",
+      "amount": 443543,
+      "balance": 2991786
+    },
+    {
+      "date": "2025-07-06",
+      "description": "VERIZON WIRELESS BILL PAY",
+      "amount": -10249,
+      "balance": 2981537
+    },
+    {
+      "date": "2025-07-07",
+      "description": "SHELL OIL 57442109800",
+      "amount": -4251,
+      "balance": 2977286
+    },
+    {
+      "date": "2025-07-07",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR POS DEBIT CARD 4821",
+      "amount": -5003,
+      "balance": 2972283
+    },
+    {
+      "date": "2025-07-08",
+      "description": "SHELL OIL 57442109800",
+      "amount": -4701,
+      "balance": 2967582
+    },
+    {
+      "date": "2025-07-09",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -18368,
+      "balance": 2949214
+    },
+    {
+      "date": "2025-07-09",
+      "description": "FIGMA INC SAN FRANCISCO CA SAAS BILLING",
+      "amount": -1810,
+      "balance": 2947404
+    },
+    {
+      "date": "2025-07-09",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 1624,
+      "balance": 2949028
+    },
+    {
+      "date": "2025-07-10",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -7707,
+      "balance": 2941321
+    },
+    {
+      "date": "2025-07-10",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -18842,
+      "balance": 2922479
+    },
+    {
+      "date": "2025-07-10",
+      "description": "MARRIOTT DOWNTOWN DENVER CO",
+      "amount": -40036,
+      "balance": 2882443
+    },
+    {
+      "date": "2025-07-10",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -19468,
+      "balance": 2862975
+    },
+    {
+      "date": "2025-07-10",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA RECURRING CARD PMT",
+      "amount": -15793,
+      "balance": 2847182
+    },
+    {
+      "date": "2025-07-11",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 119380,
+      "balance": 2966562
+    },
+    {
+      "date": "2025-07-12",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 88523,
+      "balance": 3055085
+    },
+    {
+      "date": "2025-07-13",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -14104,
+      "balance": 3040981
+    },
+    {
+      "date": "2025-07-14",
+      "description": "WHOLE FOODS MARKET #10251 PORTLAND OR",
+      "amount": -18759,
+      "balance": 3022222
+    },
+    {
+      "date": "2025-07-14",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 1751,
+      "balance": 3023973
+    },
+    {
+      "date": "2025-07-14",
+      "description": "ACH CREDIT STRIPE PAYOUT SETTLEMENT BATCH 2026",
+      "amount": 224386,
+      "balance": 3248359
+    },
+    {
+      "date": "2025-07-14",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 165949,
+      "balance": 3414308
+    },
+    {
+      "date": "2025-07-15",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -67609,
+      "balance": 3346699
+    },
+    {
+      "date": "2025-07-15",
+      "description": "INTEREST PAID ON BALANCE MONTHLY APY CREDIT",
+      "amount": 1353,
+      "balance": 3348052
+    },
+    {
+      "date": "2025-07-15",
+      "description": "COSTCO WHSE #0112 KIRKLAND WA",
+      "amount": -27861,
+      "balance": 3320191
+    },
+    {
+      "date": "2025-07-16",
+      "description": "SHELL OIL 57442109800",
+      "amount": -5462,
+      "balance": 3314729
+    },
+    {
+      "date": "2025-07-17",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -4163,
+      "balance": 3310566
+    },
+    {
+      "date": "2025-07-18",
+      "description": "FEDEX OFFICE PRINT #2201",
+      "amount": -9537,
+      "balance": 3301029
+    },
+    {
+      "date": "2025-07-18",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -1302,
+      "balance": 3299727
+    },
+    {
+      "date": "2025-07-18",
+      "description": "STAPLES 00345 OFFICE SUPPLIES POS PURCHASE",
+      "amount": -4117,
+      "balance": 3295610
+    },
+    {
+      "date": "2025-07-18",
+      "description": "ACH CREDIT SHOPIFY PAYOUT",
+      "amount": 174057,
+      "balance": 3469667
+    },
+    {
+      "date": "2025-07-18",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -2775,
+      "balance": 3466892
+    },
+    {
+      "date": "2025-07-19",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -12666,
+      "balance": 3454226
+    },
+    {
+      "date": "2025-07-19",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -1422,
+      "balance": 3452804
+    },
+    {
+      "date": "2025-07-20",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -11101,
+      "balance": 3441703
+    },
+    {
+      "date": "2025-07-20",
+      "description": "USPS PO 4028298548 POSTAGE POS DEBIT",
+      "amount": -2214,
+      "balance": 3439489
+    },
+    {
+      "date": "2025-07-20",
+      "description": "PACIFIC POWER & LIGHT UTIL",
+      "amount": -11309,
+      "balance": 3428180
+    },
+    {
+      "date": "2025-07-21",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 166061,
+      "balance": 3594241
+    },
+    {
+      "date": "2025-07-21",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -244796,
+      "balance": 3349445
+    },
+    {
+      "date": "2025-07-22",
+      "description": "USPS PO 4028298548 POSTAGE",
+      "amount": -1844,
+      "balance": 3347601
+    },
+    {
+      "date": "2025-07-23",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -20509,
+      "balance": 3327092
+    },
+    {
+      "date": "2025-07-23",
+      "description": "FEDEX OFFICE PRINT #2201 CARD PURCHASE",
+      "amount": -7204,
+      "balance": 3319888
+    },
+    {
+      "date": "2025-07-23",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -12654,
+      "balance": 3307234
+    },
+    {
+      "date": "2025-07-23",
+      "description": "STAPLES 00345 OFFICE SUPPLIES",
+      "amount": -12005,
+      "balance": 3295229
+    },
+    {
+      "date": "2025-07-23",
+      "description": "INTEREST PAID ON BALANCE MONTHLY APY CREDIT",
+      "amount": 2869,
+      "balance": 3298098
+    },
+    {
+      "date": "2025-07-24",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -12966,
+      "balance": 3285132
+    },
+    {
+      "date": "2025-07-24",
+      "description": "FIGMA INC SAN FRANCISCO CA",
+      "amount": -3767,
+      "balance": 3281365
+    },
+    {
+      "date": "2025-07-24",
+      "description": "CLOUDFLARE INC SAN FRANCISCO CA CARD PURCHASE 4821",
+      "amount": -2414,
+      "balance": 3278951
+    },
+    {
+      "date": "2025-07-24",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -13023,
+      "balance": 3265928
+    },
+    {
+      "date": "2025-07-24",
+      "description": "PEARL DISTRICT LOFTS RENT",
+      "amount": -188334,
+      "balance": 3077594
+    },
+    {
+      "date": "2025-07-24",
+      "description": "MARRIOTT DOWNTOWN DENVER CO LODGING FOLIO 88412",
+      "amount": -27117,
+      "balance": 3050477
+    },
+    {
+      "date": "2025-07-25",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 428,
+      "balance": 3050905
+    },
+    {
+      "date": "2025-07-25",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -51706,
+      "balance": 2999199
+    },
+    {
+      "date": "2025-07-25",
+      "description": "PEARL DISTRICT LOFTS RENT ACH PMT ID 4471519",
+      "amount": -185283,
+      "balance": 2813916
+    },
+    {
+      "date": "2025-07-25",
+      "description": "TRADER JOES #148 SEATTLE WA",
+      "amount": -13108,
+      "balance": 2800808
+    },
+    {
+      "date": "2025-07-25",
+      "description": "HOME DEPOT #4702 AUSTIN TX",
+      "amount": -21861,
+      "balance": 2778947
+    },
+    {
+      "date": "2025-07-26",
+      "description": "SHELL OIL 57442109800 FUEL PUMP AUTH",
+      "amount": -4367,
+      "balance": 2774580
+    },
+    {
+      "date": "2025-07-26",
+      "description": "ACH CREDIT STRIPE PAYOUT",
+      "amount": 339964,
+      "balance": 3114544
+    },
+    {
+      "date": "2025-07-26",
+      "description": "INTEREST PAID ON BALANCE",
+      "amount": 2680,
+      "balance": 3117224
+    },
+    {
+      "date": "2025-07-28",
+      "description": "PACIFIC POWER & LIGHT UTIL AUTO PAY ACH DEBIT",
+      "amount": -17253,
+      "balance": 3099971
+    },
+    {
+      "date": "2025-07-28",
+      "description": "AMAZON MKTPL*2X9K41 AMZN.COM/BILL WA",
+      "amount": -9813,
+      "balance": 3090158
+    },
+    {
+      "date": "2025-07-28",
+      "description": "SHELL OIL 57442109800",
+      "amount": -6709,
+      "balance": 3083449
+    },
+    {
+      "date": "2025-07-28",
+      "description": "VERIZON WIRELESS BILL PAY ACH AUTO DEBIT",
+      "amount": -9401,
+      "balance": 3074048
+    },
+    {
+      "date": "2025-07-28",
+      "description": "DIRECT DEPOSIT PAYROLL",
+      "amount": 398269,
+      "balance": 3472317
+    },
+    {
+      "date": "2025-07-28",
+      "description": "AWS CLOUD SERVICES US-WEST-2",
+      "amount": -10860,
+      "balance": 3461457
+    },
+    {
+      "date": "2025-07-28",
+      "description": "ACH CREDIT SHOPIFY PAYOUT MERCHANT SETTLEMENT",
+      "amount": 79819,
+      "balance": 3541276
+    },
+    {
+      "date": "2025-07-29",
+      "description": "TARGET T-1924 MINNEAPOLIS MN",
+      "amount": -2346,
+      "balance": 3538930
+    },
+    {
+      "date": "2025-07-30",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "amount": -64833,
+      "balance": 3474097
+    },
+    {
+      "date": "2025-07-31",
+      "description": "VERIZON WIRELESS BILL PAY ACH AUTO DEBIT",
+      "amount": -10904,
+      "balance": 3463193
+    },
+    {
+      "date": "2025-07-31",
+      "description": "ZOOM.US 888-799-9666 CA",
+      "amount": -3375,
+      "balance": 3459818
+    }
+  ]
+}

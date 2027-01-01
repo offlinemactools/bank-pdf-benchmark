@@ -1,0 +1,27 @@
+{
+  "model": "qwen2.5:7b",
+  "file": "B44-us-quarterly-5pg-02.pdf",
+  "elapsed_sec": 300.0,
+  "error": "timed out",
+  "json_valid": false,
+  "extracted_count": 0,
+  "score": {
+    "file": "B44-us-quarterly-5pg-02.pdf",
+    "family": "us_high_density",
+    "scanned": false,
+    "truth_rows": 120,
+    "extracted_rows": 0,
+    "exact_date_amt": 0,
+    "sign_inverted": 0,
+    "dropped_rows": 120,
+    "phantom_rows": 0,
+    "reconciles_exact": false,
+    "sum_reconciles": false,
+    "silent_corruption": false,
+    "balance_diff_cents": -5375115,
+    "json_valid": false,
+    "elapsed_sec": 300.0,
+    "error": "timed out"
+  },
+  "raw_response": ""
+}
